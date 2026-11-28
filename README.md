@@ -93,6 +93,14 @@ What each version brought: the [**release notes**](https://retroplay-gamemanager
 
 <table>
   <tr>
+    <td width="50%"><img src="images/newsstand.webp" alt="Newsstand: a magazine open on the desk, a page pulled by its corner"></td>
+    <td width="50%"><img src="images/phone.webp" alt="The phone: a page of a magazine, with the game it speaks of below"></td>
+  </tr>
+  <tr>
+    <td align="center"><sub>Newsstand</sub></td>
+    <td align="center"><sub>Newsstand on the phone</sub></td>
+  </tr>
+  <tr>
     <td width="50%"><img src="images/under-the-covers.webp" alt="Under the Covers: Tetris on a Game Boy under the covers, lit by a torch"></td>
     <td width="50%"><img src="images/card-binder.webp" alt="Card Binder: Super Mario Bros. 3 as a gold collector's card, held up out of the binder"></td>
   </tr>
@@ -169,6 +177,7 @@ What each version brought: the [**release notes**](https://retroplay-gamemanager
 - **Museum**: a hall for each decade, a glass case for each system, the spotlight as bright as the hours you played.
 - **Game Shelf**: a 3D bookcase of real boxes for each system and region. Open one, hold the cartridge or disc, read the manual.
 - **Pixel diorama**: every screenshot made of little 3D cubes, one per pixel, with real shadows.
+- **Newsstand**: your PDF magazines in piles on a 3D desk, to leaf through page by page, each page linked to the games it speaks of.
 
 **Details and media**
 - Edit titles, descriptions, dates, genres and ratings, one game or many at once.
@@ -194,13 +203,13 @@ What each version brought: the [**release notes**](https://retroplay-gamemanager
 - **Desktop Mode themes**: change its colors, fonts, music and even how each screen is laid out, or [make your own](https://retroplay-gamemanager.com/themes/).
 - **Play time** for every game, and **your retro year** told as a story, down to a card to share.
 - **Cheats** for RetroArch, from the libretro database, on as the game starts.
-- **Your phone as a remote**: browse and start games from the sofa, then a second screen with your notes, the manual and the cheats while you play.
+- **Your phone as a remote**: browse and start games from the sofa, read your magazines, then a second screen with your notes, the manual and the cheats while you play.
 - **Discord status**: your friends see what you’re playing.
 - **Saves** kept safe in the archive, so you play on the <img src="images/frontends/mister.png" width="20" height="20" align="top" alt=""> **MiSTer** and go on with your PC.
 - **DIP switches** for arcade games: lives, coins and difficulty.
 
 **Tools**
-- **Add games** from a folder of ROMs: copied into the archive, or moved, so they don't take twice the space.
+- **Add games** from a folder of ROMs: copied into the archive, or moved, so they don't take twice the space. Prototypes, betas, hacks and alternates can stay out.
 - **Verify with DATs** (No-Intro, Redump, MAME…): check your dumps and see what is missing.
 - **Export** games to a .zip and **import** them into another archive.
 - An **archive report** in one picture, and your **RetroAchievements**.
