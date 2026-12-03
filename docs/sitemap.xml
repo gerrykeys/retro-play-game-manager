@@ -3,7 +3,7 @@
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:xhtml="http://www.w3.org/1999/xhtml" xmlns:image="http://www.google.com/schemas/sitemap-image/1.1">
   <url>
     <loc>https://retroplay-gamemanager.com/</loc>
-    <lastmod>2026-11-28</lastmod>
+    <lastmod>2026-12-03</lastmod>
     <xhtml:link rel="alternate" hreflang="en" href="https://retroplay-gamemanager.com/"/>
     <xhtml:link rel="alternate" hreflang="it" href="https://retroplay-gamemanager.com/it/"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://retroplay-gamemanager.com/"/>
@@ -27,7 +27,7 @@
   </url>
   <url>
     <loc>https://retroplay-gamemanager.com/guide/archive-structure/</loc>
-    <lastmod>2026-11-28</lastmod>
+    <lastmod>2026-12-03</lastmod>
     <xhtml:link rel="alternate" hreflang="en" href="https://retroplay-gamemanager.com/guide/archive-structure/"/>
     <xhtml:link rel="alternate" hreflang="it" href="https://retroplay-gamemanager.com/it/guida/com-e-fatto/"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://retroplay-gamemanager.com/guide/archive-structure/"/>
@@ -40,6 +40,14 @@
     <xhtml:link rel="alternate" hreflang="it" href="https://retroplay-gamemanager.com/it/guida/libreria/"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://retroplay-gamemanager.com/guide/library/"/>
     <image:image><image:loc>https://retroplay-gamemanager.com/assets/anim/en/libreria/03.webp</image:loc></image:image>
+  </url>
+  <url>
+    <loc>https://retroplay-gamemanager.com/guide/sidebar/</loc>
+    <lastmod>2026-12-03</lastmod>
+    <xhtml:link rel="alternate" hreflang="en" href="https://retroplay-gamemanager.com/guide/sidebar/"/>
+    <xhtml:link rel="alternate" hreflang="it" href="https://retroplay-gamemanager.com/it/guida/barra-laterale/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://retroplay-gamemanager.com/guide/sidebar/"/>
+    <image:image><image:loc>https://retroplay-gamemanager.com/assets/anim/en/barra-laterale/06.webp</image:loc></image:image>
   </url>
   <url>
     <loc>https://retroplay-gamemanager.com/guide/timeline/</loc>
@@ -59,7 +67,7 @@
   </url>
   <url>
     <loc>https://retroplay-gamemanager.com/guide/people-behind-the-games/</loc>
-    <lastmod>2026-11-23</lastmod>
+    <lastmod>2026-12-03</lastmod>
     <xhtml:link rel="alternate" hreflang="en" href="https://retroplay-gamemanager.com/guide/people-behind-the-games/"/>
     <xhtml:link rel="alternate" hreflang="it" href="https://retroplay-gamemanager.com/it/guida/persone/"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://retroplay-gamemanager.com/guide/people-behind-the-games/"/>
@@ -67,7 +75,7 @@
   </url>
   <url>
     <loc>https://retroplay-gamemanager.com/guide/gaming-journeys/</loc>
-    <lastmod>2026-11-23</lastmod>
+    <lastmod>2026-12-03</lastmod>
     <xhtml:link rel="alternate" hreflang="en" href="https://retroplay-gamemanager.com/guide/gaming-journeys/"/>
     <xhtml:link rel="alternate" hreflang="it" href="https://retroplay-gamemanager.com/it/guida/percorsi/"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://retroplay-gamemanager.com/guide/gaming-journeys/"/>
@@ -83,15 +91,15 @@
   </url>
   <url>
     <loc>https://retroplay-gamemanager.com/guide/search-and-filter/</loc>
-    <lastmod>2026-11-22</lastmod>
+    <lastmod>2026-12-03</lastmod>
     <xhtml:link rel="alternate" hreflang="en" href="https://retroplay-gamemanager.com/guide/search-and-filter/"/>
     <xhtml:link rel="alternate" hreflang="it" href="https://retroplay-gamemanager.com/it/guida/cercare/"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://retroplay-gamemanager.com/guide/search-and-filter/"/>
-    <image:image><image:loc>https://retroplay-gamemanager.com/assets/anim/en/cercare/02.webp</image:loc></image:image>
+    <image:image><image:loc>https://retroplay-gamemanager.com/assets/anim/en/cercare/04.webp</image:loc></image:image>
   </url>
   <url>
     <loc>https://retroplay-gamemanager.com/guide/command-palette/</loc>
-    <lastmod>2026-11-22</lastmod>
+    <lastmod>2026-12-03</lastmod>
     <xhtml:link rel="alternate" hreflang="en" href="https://retroplay-gamemanager.com/guide/command-palette/"/>
     <xhtml:link rel="alternate" hreflang="it" href="https://retroplay-gamemanager.com/it/guida/comandi/"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://retroplay-gamemanager.com/guide/command-palette/"/>
@@ -123,7 +131,7 @@
   </url>
   <url>
     <loc>https://retroplay-gamemanager.com/guide/game-page/</loc>
-    <lastmod>2026-11-28</lastmod>
+    <lastmod>2026-12-03</lastmod>
     <xhtml:link rel="alternate" hreflang="en" href="https://retroplay-gamemanager.com/guide/game-page/"/>
     <xhtml:link rel="alternate" hreflang="it" href="https://retroplay-gamemanager.com/it/guida/pagina-gioco/"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://retroplay-gamemanager.com/guide/game-page/"/>
@@ -131,7 +139,7 @@
   </url>
   <url>
     <loc>https://retroplay-gamemanager.com/guide/game-menu/</loc>
-    <lastmod>2026-11-22</lastmod>
+    <lastmod>2026-12-03</lastmod>
     <xhtml:link rel="alternate" hreflang="en" href="https://retroplay-gamemanager.com/guide/game-menu/"/>
     <xhtml:link rel="alternate" hreflang="it" href="https://retroplay-gamemanager.com/it/guida/menu-selezione/"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://retroplay-gamemanager.com/guide/game-menu/"/>
@@ -147,7 +155,7 @@
   </url>
   <url>
     <loc>https://retroplay-gamemanager.com/guide/scenes/</loc>
-    <lastmod>2026-11-28</lastmod>
+    <lastmod>2026-12-01</lastmod>
     <xhtml:link rel="alternate" hreflang="en" href="https://retroplay-gamemanager.com/guide/scenes/"/>
     <xhtml:link rel="alternate" hreflang="it" href="https://retroplay-gamemanager.com/it/guida/scene/"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://retroplay-gamemanager.com/guide/scenes/"/>
@@ -155,15 +163,15 @@
   </url>
   <url>
     <loc>https://retroplay-gamemanager.com/guide/retro-tv/</loc>
-    <lastmod>2026-11-27</lastmod>
+    <lastmod>2026-12-03</lastmod>
     <xhtml:link rel="alternate" hreflang="en" href="https://retroplay-gamemanager.com/guide/retro-tv/"/>
     <xhtml:link rel="alternate" hreflang="it" href="https://retroplay-gamemanager.com/it/guida/retro-tv/"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://retroplay-gamemanager.com/guide/retro-tv/"/>
-    <image:image><image:loc>https://retroplay-gamemanager.com/assets/anim/en/retro-tv/26.webp</image:loc></image:image>
+    <image:image><image:loc>https://retroplay-gamemanager.com/assets/anim/en/retro-tv/04.webp</image:loc></image:image>
   </url>
   <url>
     <loc>https://retroplay-gamemanager.com/guide/arcade-room/</loc>
-    <lastmod>2026-11-27</lastmod>
+    <lastmod>2026-12-03</lastmod>
     <xhtml:link rel="alternate" hreflang="en" href="https://retroplay-gamemanager.com/guide/arcade-room/"/>
     <xhtml:link rel="alternate" hreflang="it" href="https://retroplay-gamemanager.com/it/guida/arcade-room/"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://retroplay-gamemanager.com/guide/arcade-room/"/>
@@ -187,7 +195,7 @@
   </url>
   <url>
     <loc>https://retroplay-gamemanager.com/guide/retro-music/</loc>
-    <lastmod>2026-11-27</lastmod>
+    <lastmod>2026-12-03</lastmod>
     <xhtml:link rel="alternate" hreflang="en" href="https://retroplay-gamemanager.com/guide/retro-music/"/>
     <xhtml:link rel="alternate" hreflang="it" href="https://retroplay-gamemanager.com/it/guida/musica/"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://retroplay-gamemanager.com/guide/retro-music/"/>
@@ -195,11 +203,11 @@
   </url>
   <url>
     <loc>https://retroplay-gamemanager.com/guide/museum/</loc>
-    <lastmod>2026-11-27</lastmod>
+    <lastmod>2026-12-03</lastmod>
     <xhtml:link rel="alternate" hreflang="en" href="https://retroplay-gamemanager.com/guide/museum/"/>
     <xhtml:link rel="alternate" hreflang="it" href="https://retroplay-gamemanager.com/it/guida/museo/"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://retroplay-gamemanager.com/guide/museum/"/>
-    <image:image><image:loc>https://retroplay-gamemanager.com/assets/anim/en/museo/06.webp</image:loc></image:image>
+    <image:image><image:loc>https://retroplay-gamemanager.com/assets/anim/en/museo/19.webp</image:loc></image:image>
   </url>
   <url>
     <loc>https://retroplay-gamemanager.com/guide/game-shelf/</loc>
@@ -219,15 +227,23 @@
   </url>
   <url>
     <loc>https://retroplay-gamemanager.com/guide/newsstand/</loc>
-    <lastmod>2026-11-28</lastmod>
+    <lastmod>2026-12-03</lastmod>
     <xhtml:link rel="alternate" hreflang="en" href="https://retroplay-gamemanager.com/guide/newsstand/"/>
     <xhtml:link rel="alternate" hreflang="it" href="https://retroplay-gamemanager.com/it/guida/edicola/"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://retroplay-gamemanager.com/guide/newsstand/"/>
     <image:image><image:loc>https://retroplay-gamemanager.com/assets/anim/en/edicola/16.webp</image:loc></image:image>
   </url>
   <url>
+    <loc>https://retroplay-gamemanager.com/guide/game-desk/</loc>
+    <lastmod>2026-12-01</lastmod>
+    <xhtml:link rel="alternate" hreflang="en" href="https://retroplay-gamemanager.com/guide/game-desk/"/>
+    <xhtml:link rel="alternate" hreflang="it" href="https://retroplay-gamemanager.com/it/guida/postazione/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://retroplay-gamemanager.com/guide/game-desk/"/>
+    <image:image><image:loc>https://retroplay-gamemanager.com/assets/anim/en/postazione/11.webp</image:loc></image:image>
+  </url>
+  <url>
     <loc>https://retroplay-gamemanager.com/guide/edit-details/</loc>
-    <lastmod>2026-11-22</lastmod>
+    <lastmod>2026-12-03</lastmod>
     <xhtml:link rel="alternate" hreflang="en" href="https://retroplay-gamemanager.com/guide/edit-details/"/>
     <xhtml:link rel="alternate" hreflang="it" href="https://retroplay-gamemanager.com/it/guida/modificare/"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://retroplay-gamemanager.com/guide/edit-details/"/>
@@ -243,7 +259,7 @@
   </url>
   <url>
     <loc>https://retroplay-gamemanager.com/guide/media-from-the-web/</loc>
-    <lastmod>2026-11-22</lastmod>
+    <lastmod>2026-12-03</lastmod>
     <xhtml:link rel="alternate" hreflang="en" href="https://retroplay-gamemanager.com/guide/media-from-the-web/"/>
     <xhtml:link rel="alternate" hreflang="it" href="https://retroplay-gamemanager.com/it/guida/web/"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://retroplay-gamemanager.com/guide/media-from-the-web/"/>
@@ -315,7 +331,7 @@
   </url>
   <url>
     <loc>https://retroplay-gamemanager.com/guide/mister-fpga/</loc>
-    <lastmod>2026-11-22</lastmod>
+    <lastmod>2026-12-03</lastmod>
     <xhtml:link rel="alternate" hreflang="en" href="https://retroplay-gamemanager.com/guide/mister-fpga/"/>
     <xhtml:link rel="alternate" hreflang="it" href="https://retroplay-gamemanager.com/it/guida/mister/"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://retroplay-gamemanager.com/guide/mister-fpga/"/>
@@ -346,8 +362,16 @@
     <image:image><image:loc>https://retroplay-gamemanager.com/assets/anim/en/batocera/09.webp</image:loc></image:image>
   </url>
   <url>
+    <loc>https://retroplay-gamemanager.com/guide/gog/</loc>
+    <lastmod>2026-12-03</lastmod>
+    <xhtml:link rel="alternate" hreflang="en" href="https://retroplay-gamemanager.com/guide/gog/"/>
+    <xhtml:link rel="alternate" hreflang="it" href="https://retroplay-gamemanager.com/it/guida/gog/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://retroplay-gamemanager.com/guide/gog/"/>
+    <image:image><image:loc>https://retroplay-gamemanager.com/assets/anim/en/gog/03.webp</image:loc></image:image>
+  </url>
+  <url>
     <loc>https://retroplay-gamemanager.com/guide/install-games/</loc>
-    <lastmod>2026-11-22</lastmod>
+    <lastmod>2026-12-03</lastmod>
     <xhtml:link rel="alternate" hreflang="en" href="https://retroplay-gamemanager.com/guide/install-games/"/>
     <xhtml:link rel="alternate" hreflang="it" href="https://retroplay-gamemanager.com/it/guida/installare/"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://retroplay-gamemanager.com/guide/install-games/"/>
@@ -387,11 +411,27 @@
   </url>
   <url>
     <loc>https://retroplay-gamemanager.com/guide/game-controls/</loc>
-    <lastmod>2026-11-27</lastmod>
+    <lastmod>2026-12-03</lastmod>
     <xhtml:link rel="alternate" hreflang="en" href="https://retroplay-gamemanager.com/guide/game-controls/"/>
     <xhtml:link rel="alternate" hreflang="it" href="https://retroplay-gamemanager.com/it/guida/comandi-gioco/"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://retroplay-gamemanager.com/guide/game-controls/"/>
     <image:image><image:loc>https://retroplay-gamemanager.com/assets/anim/en/comandi-gioco/17.webp</image:loc></image:image>
+  </url>
+  <url>
+    <loc>https://retroplay-gamemanager.com/guide/arcade-control-panel/</loc>
+    <lastmod>2026-12-03</lastmod>
+    <xhtml:link rel="alternate" hreflang="en" href="https://retroplay-gamemanager.com/guide/arcade-control-panel/"/>
+    <xhtml:link rel="alternate" hreflang="it" href="https://retroplay-gamemanager.com/it/guida/plancia/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://retroplay-gamemanager.com/guide/arcade-control-panel/"/>
+    <image:image><image:loc>https://retroplay-gamemanager.com/assets/anim/en/plancia/08.webp</image:loc></image:image>
+  </url>
+  <url>
+    <loc>https://retroplay-gamemanager.com/guide/button-mapping/</loc>
+    <lastmod>2026-12-03</lastmod>
+    <xhtml:link rel="alternate" hreflang="en" href="https://retroplay-gamemanager.com/guide/button-mapping/"/>
+    <xhtml:link rel="alternate" hreflang="it" href="https://retroplay-gamemanager.com/it/guida/controller/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://retroplay-gamemanager.com/guide/button-mapping/"/>
+    <image:image><image:loc>https://retroplay-gamemanager.com/assets/anim/en/panoramica/01.webp</image:loc></image:image>
   </url>
   <url>
     <loc>https://retroplay-gamemanager.com/guide/emulators-and-commands/</loc>
@@ -419,7 +459,7 @@
   </url>
   <url>
     <loc>https://retroplay-gamemanager.com/guide/continue-playing/</loc>
-    <lastmod>2026-11-22</lastmod>
+    <lastmod>2026-12-03</lastmod>
     <xhtml:link rel="alternate" hreflang="en" href="https://retroplay-gamemanager.com/guide/continue-playing/"/>
     <xhtml:link rel="alternate" hreflang="it" href="https://retroplay-gamemanager.com/it/guida/continua/"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://retroplay-gamemanager.com/guide/continue-playing/"/>
@@ -443,7 +483,7 @@
   </url>
   <url>
     <loc>https://retroplay-gamemanager.com/guide/speedrun/</loc>
-    <lastmod>2026-11-25</lastmod>
+    <lastmod>2026-12-03</lastmod>
     <xhtml:link rel="alternate" hreflang="en" href="https://retroplay-gamemanager.com/guide/speedrun/"/>
     <xhtml:link rel="alternate" hreflang="it" href="https://retroplay-gamemanager.com/it/guida/speedrun/"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://retroplay-gamemanager.com/guide/speedrun/"/>
@@ -483,7 +523,7 @@
   </url>
   <url>
     <loc>https://retroplay-gamemanager.com/guide/desktop-mode/</loc>
-    <lastmod>2026-11-28</lastmod>
+    <lastmod>2026-12-01</lastmod>
     <xhtml:link rel="alternate" hreflang="en" href="https://retroplay-gamemanager.com/guide/desktop-mode/"/>
     <xhtml:link rel="alternate" hreflang="it" href="https://retroplay-gamemanager.com/it/guida/desktop-mode/"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://retroplay-gamemanager.com/guide/desktop-mode/"/>
@@ -499,7 +539,7 @@
   </url>
   <url>
     <loc>https://retroplay-gamemanager.com/guide/phone-remote/</loc>
-    <lastmod>2026-11-28</lastmod>
+    <lastmod>2026-12-03</lastmod>
     <xhtml:link rel="alternate" hreflang="en" href="https://retroplay-gamemanager.com/guide/phone-remote/"/>
     <xhtml:link rel="alternate" hreflang="it" href="https://retroplay-gamemanager.com/it/guida/telefono/"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://retroplay-gamemanager.com/guide/phone-remote/"/>
@@ -507,7 +547,7 @@
   </url>
   <url>
     <loc>https://retroplay-gamemanager.com/guide/saves/</loc>
-    <lastmod>2026-11-22</lastmod>
+    <lastmod>2026-12-03</lastmod>
     <xhtml:link rel="alternate" hreflang="en" href="https://retroplay-gamemanager.com/guide/saves/"/>
     <xhtml:link rel="alternate" hreflang="it" href="https://retroplay-gamemanager.com/it/guida/salvataggi/"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://retroplay-gamemanager.com/guide/saves/"/>
@@ -515,7 +555,7 @@
   </url>
   <url>
     <loc>https://retroplay-gamemanager.com/guide/export-games/</loc>
-    <lastmod>2026-11-22</lastmod>
+    <lastmod>2026-12-03</lastmod>
     <xhtml:link rel="alternate" hreflang="en" href="https://retroplay-gamemanager.com/guide/export-games/"/>
     <xhtml:link rel="alternate" hreflang="it" href="https://retroplay-gamemanager.com/it/guida/esporta/"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://retroplay-gamemanager.com/guide/export-games/"/>
@@ -531,7 +571,7 @@
   </url>
   <url>
     <loc>https://retroplay-gamemanager.com/guide/dat-verification/</loc>
-    <lastmod>2026-11-22</lastmod>
+    <lastmod>2026-12-03</lastmod>
     <xhtml:link rel="alternate" hreflang="en" href="https://retroplay-gamemanager.com/guide/dat-verification/"/>
     <xhtml:link rel="alternate" hreflang="it" href="https://retroplay-gamemanager.com/it/guida/dat/"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://retroplay-gamemanager.com/guide/dat-verification/"/>
@@ -555,15 +595,23 @@
   </url>
   <url>
     <loc>https://retroplay-gamemanager.com/guide/retro-year/</loc>
-    <lastmod>2026-11-22</lastmod>
+    <lastmod>2026-12-03</lastmod>
     <xhtml:link rel="alternate" hreflang="en" href="https://retroplay-gamemanager.com/guide/retro-year/"/>
     <xhtml:link rel="alternate" hreflang="it" href="https://retroplay-gamemanager.com/it/guida/anno-retro/"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://retroplay-gamemanager.com/guide/retro-year/"/>
     <image:image><image:loc>https://retroplay-gamemanager.com/assets/anim/en/anno-retro/11.webp</image:loc></image:image>
   </url>
   <url>
+    <loc>https://retroplay-gamemanager.com/guide/magazine-scores/</loc>
+    <lastmod>2026-12-03</lastmod>
+    <xhtml:link rel="alternate" hreflang="en" href="https://retroplay-gamemanager.com/guide/magazine-scores/"/>
+    <xhtml:link rel="alternate" hreflang="it" href="https://retroplay-gamemanager.com/it/guida/voti-riviste/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://retroplay-gamemanager.com/guide/magazine-scores/"/>
+    <image:image><image:loc>https://retroplay-gamemanager.com/assets/anim/en/voti-riviste/06.webp</image:loc></image:image>
+  </url>
+  <url>
     <loc>https://retroplay-gamemanager.com/guide/retroachievements/</loc>
-    <lastmod>2026-11-22</lastmod>
+    <lastmod>2026-12-03</lastmod>
     <xhtml:link rel="alternate" hreflang="en" href="https://retroplay-gamemanager.com/guide/retroachievements/"/>
     <xhtml:link rel="alternate" hreflang="it" href="https://retroplay-gamemanager.com/it/guida/retroachievements/"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://retroplay-gamemanager.com/guide/retroachievements/"/>
@@ -579,7 +627,7 @@
   </url>
   <url>
     <loc>https://retroplay-gamemanager.com/guide/mcp-tools/</loc>
-    <lastmod>2026-11-28</lastmod>
+    <lastmod>2026-12-03</lastmod>
     <xhtml:link rel="alternate" hreflang="en" href="https://retroplay-gamemanager.com/guide/mcp-tools/"/>
     <xhtml:link rel="alternate" hreflang="it" href="https://retroplay-gamemanager.com/it/guida/tool-mcp/"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://retroplay-gamemanager.com/guide/mcp-tools/"/>
@@ -587,7 +635,7 @@
   </url>
   <url>
     <loc>https://retroplay-gamemanager.com/guide/settings/</loc>
-    <lastmod>2026-11-27</lastmod>
+    <lastmod>2026-12-03</lastmod>
     <xhtml:link rel="alternate" hreflang="en" href="https://retroplay-gamemanager.com/guide/settings/"/>
     <xhtml:link rel="alternate" hreflang="it" href="https://retroplay-gamemanager.com/it/guida/impostazioni/"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://retroplay-gamemanager.com/guide/settings/"/>
@@ -595,7 +643,7 @@
   </url>
   <url>
     <loc>https://retroplay-gamemanager.com/guide/updates/</loc>
-    <lastmod>2026-11-22</lastmod>
+    <lastmod>2026-12-03</lastmod>
     <xhtml:link rel="alternate" hreflang="en" href="https://retroplay-gamemanager.com/guide/updates/"/>
     <xhtml:link rel="alternate" hreflang="it" href="https://retroplay-gamemanager.com/it/guida/aggiornamenti/"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://retroplay-gamemanager.com/guide/updates/"/>
@@ -603,7 +651,7 @@
   </url>
   <url>
     <loc>https://retroplay-gamemanager.com/guide/release-notes/</loc>
-    <lastmod>2026-11-28</lastmod>
+    <lastmod>2026-12-03</lastmod>
     <xhtml:link rel="alternate" hreflang="en" href="https://retroplay-gamemanager.com/guide/release-notes/"/>
     <xhtml:link rel="alternate" hreflang="it" href="https://retroplay-gamemanager.com/it/guida/note-di-rilascio/"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://retroplay-gamemanager.com/guide/release-notes/"/>
@@ -611,7 +659,7 @@
   </url>
   <url>
     <loc>https://retroplay-gamemanager.com/guide/keyboard-shortcuts/</loc>
-    <lastmod>2026-11-22</lastmod>
+    <lastmod>2026-12-03</lastmod>
     <xhtml:link rel="alternate" hreflang="en" href="https://retroplay-gamemanager.com/guide/keyboard-shortcuts/"/>
     <xhtml:link rel="alternate" hreflang="it" href="https://retroplay-gamemanager.com/it/guida/scorciatoie/"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://retroplay-gamemanager.com/guide/keyboard-shortcuts/"/>
@@ -635,7 +683,7 @@
   </url>
   <url>
     <loc>https://retroplay-gamemanager.com/it/</loc>
-    <lastmod>2026-11-28</lastmod>
+    <lastmod>2026-12-03</lastmod>
     <xhtml:link rel="alternate" hreflang="en" href="https://retroplay-gamemanager.com/"/>
     <xhtml:link rel="alternate" hreflang="it" href="https://retroplay-gamemanager.com/it/"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://retroplay-gamemanager.com/"/>
@@ -659,7 +707,7 @@
   </url>
   <url>
     <loc>https://retroplay-gamemanager.com/it/guida/com-e-fatto/</loc>
-    <lastmod>2026-11-28</lastmod>
+    <lastmod>2026-12-03</lastmod>
     <xhtml:link rel="alternate" hreflang="en" href="https://retroplay-gamemanager.com/guide/archive-structure/"/>
     <xhtml:link rel="alternate" hreflang="it" href="https://retroplay-gamemanager.com/it/guida/com-e-fatto/"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://retroplay-gamemanager.com/guide/archive-structure/"/>
@@ -674,6 +722,14 @@
     <image:image><image:loc>https://retroplay-gamemanager.com/assets/anim/it/libreria/03.webp</image:loc></image:image>
   </url>
   <url>
+    <loc>https://retroplay-gamemanager.com/it/guida/barra-laterale/</loc>
+    <lastmod>2026-12-03</lastmod>
+    <xhtml:link rel="alternate" hreflang="en" href="https://retroplay-gamemanager.com/guide/sidebar/"/>
+    <xhtml:link rel="alternate" hreflang="it" href="https://retroplay-gamemanager.com/it/guida/barra-laterale/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://retroplay-gamemanager.com/guide/sidebar/"/>
+    <image:image><image:loc>https://retroplay-gamemanager.com/assets/anim/it/barra-laterale/06.webp</image:loc></image:image>
+  </url>
+  <url>
     <loc>https://retroplay-gamemanager.com/it/guida/linea-del-tempo/</loc>
     <lastmod>2026-11-22</lastmod>
     <xhtml:link rel="alternate" hreflang="en" href="https://retroplay-gamemanager.com/guide/timeline/"/>
@@ -683,7 +739,7 @@
   </url>
   <url>
     <loc>https://retroplay-gamemanager.com/it/guida/mappa/</loc>
-    <lastmod>2026-11-26</lastmod>
+    <lastmod>2026-12-03</lastmod>
     <xhtml:link rel="alternate" hreflang="en" href="https://retroplay-gamemanager.com/guide/company-map/"/>
     <xhtml:link rel="alternate" hreflang="it" href="https://retroplay-gamemanager.com/it/guida/mappa/"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://retroplay-gamemanager.com/guide/company-map/"/>
@@ -691,7 +747,7 @@
   </url>
   <url>
     <loc>https://retroplay-gamemanager.com/it/guida/persone/</loc>
-    <lastmod>2026-11-23</lastmod>
+    <lastmod>2026-12-03</lastmod>
     <xhtml:link rel="alternate" hreflang="en" href="https://retroplay-gamemanager.com/guide/people-behind-the-games/"/>
     <xhtml:link rel="alternate" hreflang="it" href="https://retroplay-gamemanager.com/it/guida/persone/"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://retroplay-gamemanager.com/guide/people-behind-the-games/"/>
@@ -699,7 +755,7 @@
   </url>
   <url>
     <loc>https://retroplay-gamemanager.com/it/guida/percorsi/</loc>
-    <lastmod>2026-11-23</lastmod>
+    <lastmod>2026-12-03</lastmod>
     <xhtml:link rel="alternate" hreflang="en" href="https://retroplay-gamemanager.com/guide/gaming-journeys/"/>
     <xhtml:link rel="alternate" hreflang="it" href="https://retroplay-gamemanager.com/it/guida/percorsi/"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://retroplay-gamemanager.com/guide/gaming-journeys/"/>
@@ -715,11 +771,11 @@
   </url>
   <url>
     <loc>https://retroplay-gamemanager.com/it/guida/cercare/</loc>
-    <lastmod>2026-11-22</lastmod>
+    <lastmod>2026-12-03</lastmod>
     <xhtml:link rel="alternate" hreflang="en" href="https://retroplay-gamemanager.com/guide/search-and-filter/"/>
     <xhtml:link rel="alternate" hreflang="it" href="https://retroplay-gamemanager.com/it/guida/cercare/"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://retroplay-gamemanager.com/guide/search-and-filter/"/>
-    <image:image><image:loc>https://retroplay-gamemanager.com/assets/anim/it/cercare/02.webp</image:loc></image:image>
+    <image:image><image:loc>https://retroplay-gamemanager.com/assets/anim/it/cercare/04.webp</image:loc></image:image>
   </url>
   <url>
     <loc>https://retroplay-gamemanager.com/it/guida/comandi/</loc>
@@ -731,7 +787,7 @@
   </url>
   <url>
     <loc>https://retroplay-gamemanager.com/it/guida/filtri-salvati/</loc>
-    <lastmod>2026-11-22</lastmod>
+    <lastmod>2026-12-03</lastmod>
     <xhtml:link rel="alternate" hreflang="en" href="https://retroplay-gamemanager.com/guide/saved-filters/"/>
     <xhtml:link rel="alternate" hreflang="it" href="https://retroplay-gamemanager.com/it/guida/filtri-salvati/"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://retroplay-gamemanager.com/guide/saved-filters/"/>
@@ -755,7 +811,7 @@
   </url>
   <url>
     <loc>https://retroplay-gamemanager.com/it/guida/pagina-gioco/</loc>
-    <lastmod>2026-11-28</lastmod>
+    <lastmod>2026-12-03</lastmod>
     <xhtml:link rel="alternate" hreflang="en" href="https://retroplay-gamemanager.com/guide/game-page/"/>
     <xhtml:link rel="alternate" hreflang="it" href="https://retroplay-gamemanager.com/it/guida/pagina-gioco/"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://retroplay-gamemanager.com/guide/game-page/"/>
@@ -763,7 +819,7 @@
   </url>
   <url>
     <loc>https://retroplay-gamemanager.com/it/guida/menu-selezione/</loc>
-    <lastmod>2026-11-22</lastmod>
+    <lastmod>2026-12-03</lastmod>
     <xhtml:link rel="alternate" hreflang="en" href="https://retroplay-gamemanager.com/guide/game-menu/"/>
     <xhtml:link rel="alternate" hreflang="it" href="https://retroplay-gamemanager.com/it/guida/menu-selezione/"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://retroplay-gamemanager.com/guide/game-menu/"/>
@@ -779,7 +835,7 @@
   </url>
   <url>
     <loc>https://retroplay-gamemanager.com/it/guida/scene/</loc>
-    <lastmod>2026-11-28</lastmod>
+    <lastmod>2026-12-03</lastmod>
     <xhtml:link rel="alternate" hreflang="en" href="https://retroplay-gamemanager.com/guide/scenes/"/>
     <xhtml:link rel="alternate" hreflang="it" href="https://retroplay-gamemanager.com/it/guida/scene/"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://retroplay-gamemanager.com/guide/scenes/"/>
@@ -787,15 +843,15 @@
   </url>
   <url>
     <loc>https://retroplay-gamemanager.com/it/guida/retro-tv/</loc>
-    <lastmod>2026-11-27</lastmod>
+    <lastmod>2026-12-03</lastmod>
     <xhtml:link rel="alternate" hreflang="en" href="https://retroplay-gamemanager.com/guide/retro-tv/"/>
     <xhtml:link rel="alternate" hreflang="it" href="https://retroplay-gamemanager.com/it/guida/retro-tv/"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://retroplay-gamemanager.com/guide/retro-tv/"/>
-    <image:image><image:loc>https://retroplay-gamemanager.com/assets/anim/it/retro-tv/26.webp</image:loc></image:image>
+    <image:image><image:loc>https://retroplay-gamemanager.com/assets/anim/it/retro-tv/04.webp</image:loc></image:image>
   </url>
   <url>
     <loc>https://retroplay-gamemanager.com/it/guida/arcade-room/</loc>
-    <lastmod>2026-11-27</lastmod>
+    <lastmod>2026-12-03</lastmod>
     <xhtml:link rel="alternate" hreflang="en" href="https://retroplay-gamemanager.com/guide/arcade-room/"/>
     <xhtml:link rel="alternate" hreflang="it" href="https://retroplay-gamemanager.com/it/guida/arcade-room/"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://retroplay-gamemanager.com/guide/arcade-room/"/>
@@ -803,7 +859,7 @@
   </url>
   <url>
     <loc>https://retroplay-gamemanager.com/it/guida/sotto-le-coperte/</loc>
-    <lastmod>2026-11-27</lastmod>
+    <lastmod>2026-12-03</lastmod>
     <xhtml:link rel="alternate" hreflang="en" href="https://retroplay-gamemanager.com/guide/under-the-covers/"/>
     <xhtml:link rel="alternate" hreflang="it" href="https://retroplay-gamemanager.com/it/guida/sotto-le-coperte/"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://retroplay-gamemanager.com/guide/under-the-covers/"/>
@@ -811,7 +867,7 @@
   </url>
   <url>
     <loc>https://retroplay-gamemanager.com/it/guida/raccoglitore/</loc>
-    <lastmod>2026-11-27</lastmod>
+    <lastmod>2026-12-03</lastmod>
     <xhtml:link rel="alternate" hreflang="en" href="https://retroplay-gamemanager.com/guide/card-binder/"/>
     <xhtml:link rel="alternate" hreflang="it" href="https://retroplay-gamemanager.com/it/guida/raccoglitore/"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://retroplay-gamemanager.com/guide/card-binder/"/>
@@ -819,7 +875,7 @@
   </url>
   <url>
     <loc>https://retroplay-gamemanager.com/it/guida/musica/</loc>
-    <lastmod>2026-11-27</lastmod>
+    <lastmod>2026-12-03</lastmod>
     <xhtml:link rel="alternate" hreflang="en" href="https://retroplay-gamemanager.com/guide/retro-music/"/>
     <xhtml:link rel="alternate" hreflang="it" href="https://retroplay-gamemanager.com/it/guida/musica/"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://retroplay-gamemanager.com/guide/retro-music/"/>
@@ -827,11 +883,11 @@
   </url>
   <url>
     <loc>https://retroplay-gamemanager.com/it/guida/museo/</loc>
-    <lastmod>2026-11-27</lastmod>
+    <lastmod>2026-12-03</lastmod>
     <xhtml:link rel="alternate" hreflang="en" href="https://retroplay-gamemanager.com/guide/museum/"/>
     <xhtml:link rel="alternate" hreflang="it" href="https://retroplay-gamemanager.com/it/guida/museo/"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://retroplay-gamemanager.com/guide/museum/"/>
-    <image:image><image:loc>https://retroplay-gamemanager.com/assets/anim/it/museo/06.webp</image:loc></image:image>
+    <image:image><image:loc>https://retroplay-gamemanager.com/assets/anim/it/museo/19.webp</image:loc></image:image>
   </url>
   <url>
     <loc>https://retroplay-gamemanager.com/it/guida/dorsi/</loc>
@@ -843,7 +899,7 @@
   </url>
   <url>
     <loc>https://retroplay-gamemanager.com/it/guida/diorama/</loc>
-    <lastmod>2026-11-27</lastmod>
+    <lastmod>2026-12-03</lastmod>
     <xhtml:link rel="alternate" hreflang="en" href="https://retroplay-gamemanager.com/guide/pixel-diorama/"/>
     <xhtml:link rel="alternate" hreflang="it" href="https://retroplay-gamemanager.com/it/guida/diorama/"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://retroplay-gamemanager.com/guide/pixel-diorama/"/>
@@ -851,15 +907,23 @@
   </url>
   <url>
     <loc>https://retroplay-gamemanager.com/it/guida/edicola/</loc>
-    <lastmod>2026-11-28</lastmod>
+    <lastmod>2026-12-03</lastmod>
     <xhtml:link rel="alternate" hreflang="en" href="https://retroplay-gamemanager.com/guide/newsstand/"/>
     <xhtml:link rel="alternate" hreflang="it" href="https://retroplay-gamemanager.com/it/guida/edicola/"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://retroplay-gamemanager.com/guide/newsstand/"/>
     <image:image><image:loc>https://retroplay-gamemanager.com/assets/anim/it/edicola/16.webp</image:loc></image:image>
   </url>
   <url>
+    <loc>https://retroplay-gamemanager.com/it/guida/postazione/</loc>
+    <lastmod>2026-12-03</lastmod>
+    <xhtml:link rel="alternate" hreflang="en" href="https://retroplay-gamemanager.com/guide/game-desk/"/>
+    <xhtml:link rel="alternate" hreflang="it" href="https://retroplay-gamemanager.com/it/guida/postazione/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://retroplay-gamemanager.com/guide/game-desk/"/>
+    <image:image><image:loc>https://retroplay-gamemanager.com/assets/anim/it/postazione/11.webp</image:loc></image:image>
+  </url>
+  <url>
     <loc>https://retroplay-gamemanager.com/it/guida/modificare/</loc>
-    <lastmod>2026-11-22</lastmod>
+    <lastmod>2026-12-03</lastmod>
     <xhtml:link rel="alternate" hreflang="en" href="https://retroplay-gamemanager.com/guide/edit-details/"/>
     <xhtml:link rel="alternate" hreflang="it" href="https://retroplay-gamemanager.com/it/guida/modificare/"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://retroplay-gamemanager.com/guide/edit-details/"/>
@@ -875,7 +939,7 @@
   </url>
   <url>
     <loc>https://retroplay-gamemanager.com/it/guida/web/</loc>
-    <lastmod>2026-11-22</lastmod>
+    <lastmod>2026-12-03</lastmod>
     <xhtml:link rel="alternate" hreflang="en" href="https://retroplay-gamemanager.com/guide/media-from-the-web/"/>
     <xhtml:link rel="alternate" hreflang="it" href="https://retroplay-gamemanager.com/it/guida/web/"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://retroplay-gamemanager.com/guide/media-from-the-web/"/>
@@ -915,7 +979,7 @@
   </url>
   <url>
     <loc>https://retroplay-gamemanager.com/it/guida/unire/</loc>
-    <lastmod>2026-11-22</lastmod>
+    <lastmod>2026-12-03</lastmod>
     <xhtml:link rel="alternate" hreflang="en" href="https://retroplay-gamemanager.com/guide/join-duplicates/"/>
     <xhtml:link rel="alternate" hreflang="it" href="https://retroplay-gamemanager.com/it/guida/unire/"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://retroplay-gamemanager.com/guide/join-duplicates/"/>
@@ -923,7 +987,7 @@
   </url>
   <url>
     <loc>https://retroplay-gamemanager.com/it/guida/formati/</loc>
-    <lastmod>2026-11-22</lastmod>
+    <lastmod>2026-12-03</lastmod>
     <xhtml:link rel="alternate" hreflang="en" href="https://retroplay-gamemanager.com/guide/delete-a-format/"/>
     <xhtml:link rel="alternate" hreflang="it" href="https://retroplay-gamemanager.com/it/guida/formati/"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://retroplay-gamemanager.com/guide/delete-a-format/"/>
@@ -931,7 +995,7 @@
   </url>
   <url>
     <loc>https://retroplay-gamemanager.com/it/guida/romset/</loc>
-    <lastmod>2026-11-22</lastmod>
+    <lastmod>2026-12-03</lastmod>
     <xhtml:link rel="alternate" hreflang="en" href="https://retroplay-gamemanager.com/guide/arcade-rom-sets/"/>
     <xhtml:link rel="alternate" hreflang="it" href="https://retroplay-gamemanager.com/it/guida/romset/"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://retroplay-gamemanager.com/guide/arcade-rom-sets/"/>
@@ -947,7 +1011,7 @@
   </url>
   <url>
     <loc>https://retroplay-gamemanager.com/it/guida/mister/</loc>
-    <lastmod>2026-11-22</lastmod>
+    <lastmod>2026-12-03</lastmod>
     <xhtml:link rel="alternate" hreflang="en" href="https://retroplay-gamemanager.com/guide/mister-fpga/"/>
     <xhtml:link rel="alternate" hreflang="it" href="https://retroplay-gamemanager.com/it/guida/mister/"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://retroplay-gamemanager.com/guide/mister-fpga/"/>
@@ -976,6 +1040,14 @@
     <xhtml:link rel="alternate" hreflang="it" href="https://retroplay-gamemanager.com/it/guida/batocera/"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://retroplay-gamemanager.com/guide/batocera/"/>
     <image:image><image:loc>https://retroplay-gamemanager.com/assets/anim/it/batocera/09.webp</image:loc></image:image>
+  </url>
+  <url>
+    <loc>https://retroplay-gamemanager.com/it/guida/gog/</loc>
+    <lastmod>2026-12-03</lastmod>
+    <xhtml:link rel="alternate" hreflang="en" href="https://retroplay-gamemanager.com/guide/gog/"/>
+    <xhtml:link rel="alternate" hreflang="it" href="https://retroplay-gamemanager.com/it/guida/gog/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://retroplay-gamemanager.com/guide/gog/"/>
+    <image:image><image:loc>https://retroplay-gamemanager.com/assets/anim/it/gog/03.webp</image:loc></image:image>
   </url>
   <url>
     <loc>https://retroplay-gamemanager.com/it/guida/installare/</loc>
@@ -1019,11 +1091,27 @@
   </url>
   <url>
     <loc>https://retroplay-gamemanager.com/it/guida/comandi-gioco/</loc>
-    <lastmod>2026-11-27</lastmod>
+    <lastmod>2026-12-03</lastmod>
     <xhtml:link rel="alternate" hreflang="en" href="https://retroplay-gamemanager.com/guide/game-controls/"/>
     <xhtml:link rel="alternate" hreflang="it" href="https://retroplay-gamemanager.com/it/guida/comandi-gioco/"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://retroplay-gamemanager.com/guide/game-controls/"/>
     <image:image><image:loc>https://retroplay-gamemanager.com/assets/anim/it/comandi-gioco/17.webp</image:loc></image:image>
+  </url>
+  <url>
+    <loc>https://retroplay-gamemanager.com/it/guida/plancia/</loc>
+    <lastmod>2026-12-03</lastmod>
+    <xhtml:link rel="alternate" hreflang="en" href="https://retroplay-gamemanager.com/guide/arcade-control-panel/"/>
+    <xhtml:link rel="alternate" hreflang="it" href="https://retroplay-gamemanager.com/it/guida/plancia/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://retroplay-gamemanager.com/guide/arcade-control-panel/"/>
+    <image:image><image:loc>https://retroplay-gamemanager.com/assets/anim/it/plancia/08.webp</image:loc></image:image>
+  </url>
+  <url>
+    <loc>https://retroplay-gamemanager.com/it/guida/controller/</loc>
+    <lastmod>2026-12-03</lastmod>
+    <xhtml:link rel="alternate" hreflang="en" href="https://retroplay-gamemanager.com/guide/button-mapping/"/>
+    <xhtml:link rel="alternate" hreflang="it" href="https://retroplay-gamemanager.com/it/guida/controller/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://retroplay-gamemanager.com/guide/button-mapping/"/>
+    <image:image><image:loc>https://retroplay-gamemanager.com/assets/anim/it/panoramica/01.webp</image:loc></image:image>
   </url>
   <url>
     <loc>https://retroplay-gamemanager.com/it/guida/emulatori/</loc>
@@ -1067,7 +1155,7 @@
   </url>
   <url>
     <loc>https://retroplay-gamemanager.com/it/guida/discord/</loc>
-    <lastmod>2026-11-22</lastmod>
+    <lastmod>2026-12-03</lastmod>
     <xhtml:link rel="alternate" hreflang="en" href="https://retroplay-gamemanager.com/guide/discord-status/"/>
     <xhtml:link rel="alternate" hreflang="it" href="https://retroplay-gamemanager.com/it/guida/discord/"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://retroplay-gamemanager.com/guide/discord-status/"/>
@@ -1075,7 +1163,7 @@
   </url>
   <url>
     <loc>https://retroplay-gamemanager.com/it/guida/speedrun/</loc>
-    <lastmod>2026-11-25</lastmod>
+    <lastmod>2026-12-03</lastmod>
     <xhtml:link rel="alternate" hreflang="en" href="https://retroplay-gamemanager.com/guide/speedrun/"/>
     <xhtml:link rel="alternate" hreflang="it" href="https://retroplay-gamemanager.com/it/guida/speedrun/"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://retroplay-gamemanager.com/guide/speedrun/"/>
@@ -1083,7 +1171,7 @@
   </url>
   <url>
     <loc>https://retroplay-gamemanager.com/it/guida/corsa/</loc>
-    <lastmod>2026-11-25</lastmod>
+    <lastmod>2026-12-03</lastmod>
     <xhtml:link rel="alternate" hreflang="en" href="https://retroplay-gamemanager.com/guide/try-a-run/"/>
     <xhtml:link rel="alternate" hreflang="it" href="https://retroplay-gamemanager.com/it/guida/corsa/"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://retroplay-gamemanager.com/guide/try-a-run/"/>
@@ -1107,7 +1195,7 @@
   </url>
   <url>
     <loc>https://retroplay-gamemanager.com/it/guida/simili/</loc>
-    <lastmod>2026-11-22</lastmod>
+    <lastmod>2026-12-03</lastmod>
     <xhtml:link rel="alternate" hreflang="en" href="https://retroplay-gamemanager.com/guide/more-like-this/"/>
     <xhtml:link rel="alternate" hreflang="it" href="https://retroplay-gamemanager.com/it/guida/simili/"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://retroplay-gamemanager.com/guide/more-like-this/"/>
@@ -1115,7 +1203,7 @@
   </url>
   <url>
     <loc>https://retroplay-gamemanager.com/it/guida/desktop-mode/</loc>
-    <lastmod>2026-11-28</lastmod>
+    <lastmod>2026-12-03</lastmod>
     <xhtml:link rel="alternate" hreflang="en" href="https://retroplay-gamemanager.com/guide/desktop-mode/"/>
     <xhtml:link rel="alternate" hreflang="it" href="https://retroplay-gamemanager.com/it/guida/desktop-mode/"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://retroplay-gamemanager.com/guide/desktop-mode/"/>
@@ -1139,7 +1227,7 @@
   </url>
   <url>
     <loc>https://retroplay-gamemanager.com/it/guida/salvataggi/</loc>
-    <lastmod>2026-11-22</lastmod>
+    <lastmod>2026-12-03</lastmod>
     <xhtml:link rel="alternate" hreflang="en" href="https://retroplay-gamemanager.com/guide/saves/"/>
     <xhtml:link rel="alternate" hreflang="it" href="https://retroplay-gamemanager.com/it/guida/salvataggi/"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://retroplay-gamemanager.com/guide/saves/"/>
@@ -1194,6 +1282,14 @@
     <image:image><image:loc>https://retroplay-gamemanager.com/assets/anim/it/anno-retro/11.webp</image:loc></image:image>
   </url>
   <url>
+    <loc>https://retroplay-gamemanager.com/it/guida/voti-riviste/</loc>
+    <lastmod>2026-12-03</lastmod>
+    <xhtml:link rel="alternate" hreflang="en" href="https://retroplay-gamemanager.com/guide/magazine-scores/"/>
+    <xhtml:link rel="alternate" hreflang="it" href="https://retroplay-gamemanager.com/it/guida/voti-riviste/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://retroplay-gamemanager.com/guide/magazine-scores/"/>
+    <image:image><image:loc>https://retroplay-gamemanager.com/assets/anim/it/voti-riviste/06.webp</image:loc></image:image>
+  </url>
+  <url>
     <loc>https://retroplay-gamemanager.com/it/guida/retroachievements/</loc>
     <lastmod>2026-11-22</lastmod>
     <xhtml:link rel="alternate" hreflang="en" href="https://retroplay-gamemanager.com/guide/retroachievements/"/>
@@ -1211,7 +1307,7 @@
   </url>
   <url>
     <loc>https://retroplay-gamemanager.com/it/guida/tool-mcp/</loc>
-    <lastmod>2026-11-28</lastmod>
+    <lastmod>2026-12-03</lastmod>
     <xhtml:link rel="alternate" hreflang="en" href="https://retroplay-gamemanager.com/guide/mcp-tools/"/>
     <xhtml:link rel="alternate" hreflang="it" href="https://retroplay-gamemanager.com/it/guida/tool-mcp/"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://retroplay-gamemanager.com/guide/mcp-tools/"/>
@@ -1219,7 +1315,7 @@
   </url>
   <url>
     <loc>https://retroplay-gamemanager.com/it/guida/impostazioni/</loc>
-    <lastmod>2026-11-27</lastmod>
+    <lastmod>2026-12-03</lastmod>
     <xhtml:link rel="alternate" hreflang="en" href="https://retroplay-gamemanager.com/guide/settings/"/>
     <xhtml:link rel="alternate" hreflang="it" href="https://retroplay-gamemanager.com/it/guida/impostazioni/"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://retroplay-gamemanager.com/guide/settings/"/>
@@ -1235,7 +1331,7 @@
   </url>
   <url>
     <loc>https://retroplay-gamemanager.com/it/guida/note-di-rilascio/</loc>
-    <lastmod>2026-11-28</lastmod>
+    <lastmod>2026-12-03</lastmod>
     <xhtml:link rel="alternate" hreflang="en" href="https://retroplay-gamemanager.com/guide/release-notes/"/>
     <xhtml:link rel="alternate" hreflang="it" href="https://retroplay-gamemanager.com/it/guida/note-di-rilascio/"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://retroplay-gamemanager.com/guide/release-notes/"/>
@@ -1243,7 +1339,7 @@
   </url>
   <url>
     <loc>https://retroplay-gamemanager.com/it/guida/scorciatoie/</loc>
-    <lastmod>2026-11-22</lastmod>
+    <lastmod>2026-12-03</lastmod>
     <xhtml:link rel="alternate" hreflang="en" href="https://retroplay-gamemanager.com/guide/keyboard-shortcuts/"/>
     <xhtml:link rel="alternate" hreflang="it" href="https://retroplay-gamemanager.com/it/guida/scorciatoie/"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://retroplay-gamemanager.com/guide/keyboard-shortcuts/"/>
@@ -1307,7 +1403,7 @@
   </url>
   <url>
     <loc>https://retroplay-gamemanager.com/themes/theme-json/</loc>
-    <lastmod>2026-11-28</lastmod>
+    <lastmod>2026-12-01</lastmod>
     <xhtml:link rel="alternate" hreflang="en" href="https://retroplay-gamemanager.com/themes/theme-json/"/>
     <xhtml:link rel="alternate" hreflang="it" href="https://retroplay-gamemanager.com/it/themes/theme-json/"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://retroplay-gamemanager.com/themes/theme-json/"/>
@@ -1523,7 +1619,7 @@
   </url>
   <url>
     <loc>https://retroplay-gamemanager.com/it/themes/theme-json/</loc>
-    <lastmod>2026-11-28</lastmod>
+    <lastmod>2026-12-01</lastmod>
     <xhtml:link rel="alternate" hreflang="en" href="https://retroplay-gamemanager.com/themes/theme-json/"/>
     <xhtml:link rel="alternate" hreflang="it" href="https://retroplay-gamemanager.com/it/themes/theme-json/"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://retroplay-gamemanager.com/themes/theme-json/"/>

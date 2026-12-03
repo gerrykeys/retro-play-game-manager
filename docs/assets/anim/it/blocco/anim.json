@@ -7,7 +7,7 @@
    "hold": 900,
    "cursor": {
     "x": 75.04,
-    "y": 60.06
+    "y": 78.16
    },
    "action": "click",
    "label": "Ctrl + clic"
@@ -17,7 +17,7 @@
    "hold": 900,
    "cursor": {
     "x": 29.27,
-    "y": 60.06
+    "y": 78.16
    },
    "action": "click",
    "label": "Ctrl + clic"
@@ -27,7 +27,7 @@
    "hold": 900,
    "cursor": {
     "x": 90.29,
-    "y": 60.06
+    "y": 78.16
    },
    "action": "click",
    "label": "Ctrl + clic"

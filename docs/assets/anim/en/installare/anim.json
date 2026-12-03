@@ -17,7 +17,7 @@
    "hold": 800,
    "cursor": {
     "x": 75.04,
-    "y": 57.26
+    "y": 60.26
    },
    "action": "click",
    "label": "Ctrl + click"
@@ -27,7 +27,7 @@
    "hold": 800,
    "cursor": {
     "x": 90.29,
-    "y": 57.26
+    "y": 60.26
    },
    "action": "click",
    "label": "Ctrl + click"
@@ -37,7 +37,7 @@
    "hold": 1300,
    "cursor": {
     "x": 75.04,
-    "y": 57.26
+    "y": 60.26
    },
    "action": "right"
   },
@@ -46,7 +46,7 @@
    "hold": 1300,
    "cursor": {
     "x": 84.37,
-    "y": 7.04
+    "y": 9.29
    },
    "action": "click"
   },

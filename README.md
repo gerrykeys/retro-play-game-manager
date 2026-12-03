@@ -73,7 +73,7 @@ Retro Play Game Manager keeps your games in order: you add them, fix titles and 
 | 🎮 **The frontend** | Where you play: <img src="images/frontends/es-de.png" width="20" height="20" align="top" alt=""> **ES-DE** or <img src="images/frontends/retroarch.png" width="20" height="20" align="top" alt=""> **RetroArch** on your PC, a <img src="images/frontends/mister.png" width="20" height="20" align="top" alt=""> **MiSTer FPGA**, a <img src="images/frontends/retropie.png" width="20" height="20" align="top" alt=""> **RetroPie** or a <img src="images/frontends/batocera.png" width="20" height="20" align="top" alt=""> **Batocera**. The app installs games there and starts them. |
 
 > [!TIP]
-> **Scrape your games with ScreenScraper.** Much of the app comes alive only when your games have their details and media: the timeline and *On this day* need the release dates, the company map the developers, Retro TV, Arcade Room and Under the Covers the videos, the Game Shelf the covers. Right after adding games, get them from [ScreenScraper](https://www.screenscraper.fr/): a free account is enough. → [How to scrape](https://retroplay-gamemanager.com/guide/scraping/)
+> **Scrape your games with ScreenScraper.** Much of the app comes alive only when your games have their details and media: the timeline and *On this day* need the release dates, the company map the developers, Retro TV, Arcade Room and Under the Covers the videos, the Game Shelf and the Game Desk the covers. Right after adding games, get them from [ScreenScraper](https://www.screenscraper.fr/): a free account is enough. → [How to scrape](https://retroplay-gamemanager.com/guide/scraping/)
 
 ## Download
 
@@ -93,6 +93,38 @@ What each version brought: the [**release notes**](https://retroplay-gamemanager
 
 <table>
   <tr>
+    <td width="50%"><img src="images/game-desk.webp" alt="Game Desk: the Super Nintendo on its table with the TV, Street Fighter II Turbo read on the screen"></td>
+    <td width="50%"><img src="images/game-desk-amiga.webp" alt="Game Desk: the Amiga on its desk, its disks in a box with their covers"></td>
+  </tr>
+  <tr>
+    <td align="center"><sub>Game Desk</sub></td>
+    <td align="center"><sub>Game Desk: the Amiga</sub></td>
+  </tr>
+  <tr>
+    <td width="50%"><img src="images/retro-tv.webp" alt="Retro TV: a game on a cathode-ray television in a living room in 3D"></td>
+    <td width="50%"><img src="images/arcade-room.webp" alt="Arcade Room: a token taken from the jar beside the candy cabinet"></td>
+  </tr>
+  <tr>
+    <td align="center"><sub>Retro TV</sub></td>
+    <td align="center"><sub>Arcade Room and its tokens</sub></td>
+  </tr>
+  <tr>
+    <td width="50%"><img src="images/museum.webp" alt="Museum: a hall of the ’90s with two cases set up and their games on the walls"></td>
+    <td width="50%"><img src="images/mixtape.webp" alt="Retro Music: a mixtape, its card written by hand with the titles of its tracks"></td>
+  </tr>
+  <tr>
+    <td align="center"><sub>Museum</sub></td>
+    <td align="center"><sub>Mixtapes</sub></td>
+  </tr>
+  <tr>
+    <td width="50%"><img src="images/search.webp" alt="The search: “konami on nes” understood as Konami and the NES"></td>
+    <td width="50%"><img src="images/control-panel.webp" alt="Street Fighter II’s control panel: an 8-way lever and 6 buttons, each described"></td>
+  </tr>
+  <tr>
+    <td align="center"><sub>A search that understands</sub></td>
+    <td align="center"><sub>Arcade control panels</sub></td>
+  </tr>
+  <tr>
     <td width="50%"><img src="images/newsstand.webp" alt="Newsstand: a magazine open on the desk, a page pulled by its corner"></td>
     <td width="50%"><img src="images/phone.webp" alt="The phone: a page of a magazine, with the game it speaks of below"></td>
   </tr>
@@ -109,28 +141,12 @@ What each version brought: the [**release notes**](https://retroplay-gamemanager
     <td align="center"><sub>Card Binder</sub></td>
   </tr>
   <tr>
-    <td width="50%"><img src="images/retro-music.webp" alt="Retro Music: a cassette in a hi-fi deck, the game's video on the TV behind it"></td>
     <td width="50%"><img src="images/game-shelf.webp" alt="Game Shelf: the Super Mario World box taken from the bookcase"></td>
-  </tr>
-  <tr>
-    <td align="center"><sub>Retro Music</sub></td>
-    <td align="center"><sub>Game Shelf</sub></td>
-  </tr>
-  <tr>
-    <td width="50%"><img src="images/museum.webp" alt="Museum: the hall of the ’90s, each system in a glass case under a spotlight"></td>
     <td width="50%"><img src="images/pixel-diorama.webp" alt="Pixel diorama: Super Mario World's screenshot made of little 3D cubes"></td>
   </tr>
   <tr>
-    <td align="center"><sub>Museum</sub></td>
+    <td align="center"><sub>Game Shelf</sub></td>
     <td align="center"><sub>Pixel diorama</sub></td>
-  </tr>
-  <tr>
-    <td width="50%"><img src="images/retro-tv.webp" alt="Retro TV: a game's video on a cathode-ray television in a living room"></td>
-    <td width="50%"><img src="images/arcade-room.webp" alt="Arcade Room: an arcade game on a candy cabinet in an '80s arcade"></td>
-  </tr>
-  <tr>
-    <td align="center"><sub>Retro TV</sub></td>
-    <td align="center"><sub>Arcade Room</sub></td>
   </tr>
   <tr>
     <td width="50%"><img src="images/game-page.webp" alt="A game's page: artwork, Play button, details and media"></td>
@@ -141,20 +157,12 @@ What each version brought: the [**release notes**](https://retroplay-gamemanager
     <td align="center"><sub>Desktop Mode</sub></td>
   </tr>
   <tr>
-    <td width="50%"><img src="images/game-controls.webp" alt="Controls at a glance: the Super Nintendo pad with what each button does in Super Mario World"></td>
     <td width="50%"><img src="images/people.webp" alt="The people behind the games: a composer's career as an animated score"></td>
-  </tr>
-  <tr>
-    <td align="center"><sub>Controls at a glance</sub></td>
-    <td align="center"><sub>The people behind the games</sub></td>
-  </tr>
-  <tr>
     <td width="50%"><img src="images/journeys.webp" alt="A gaming journey: platformers in a row, each step with a note"></td>
-    <td width="50%"><img src="images/company-map.webp" alt="The company map: developers and publishers on a world map"></td>
   </tr>
   <tr>
+    <td align="center"><sub>The people behind the games</sub></td>
     <td align="center"><sub>Gaming journeys</sub></td>
-    <td align="center"><sub>The company map</sub></td>
   </tr>
 </table>
 
@@ -163,18 +171,21 @@ What each version brought: the [**release notes**](https://retroplay-gamemanager
 - A **company map**: the developers and publishers of your games where they are in the world, and the people who make games on their own.
 - **The people behind the games**: composers and designers, each career an animated score or blueprint, with the soundtrack a click away.
 - **Gaming journeys**: games in a row, a note for each step, shared as a .zip with no game files.
-- Instant search and filters, saved filters, **favorites** and **collections**.
+- A **search that understands** phrases like *Konami on NES* or *racing 80s*, a bar that always tells you what you are seeing, filters, saved filters, **favorites** and **collections**.
+- **Favorite systems** at the top of the sidebar, groups that fold, or the sidebar as a column of icons.
+- **Magazine scores**: what Famitsu, EGM, CVG and other magazines gave your games, as stickers, and the **masterpieces**.
 - Video and screenshots on hover, and games compared side by side.
 - A **command palette** (<kbd>Ctrl K</kbd>): games, systems, views, settings and actions in one box.
 - **More like this** on every game’s page: the same series, developer or genre.
 
 **Scenes**, a showcase at the foot of the sidebar
-- **Retro TV**: your games' videos on a cathode-ray television, with channels and zapping, 12 TVs (famous ones too) and 5 illustrated rooms. Press Play and the game runs right there, on the TV, its console beside it.
-- **Arcade Room**: your arcade games on a 3D candy cabinet in the arcades of the ’80s, and you play them on it. For vertical games the monitor turns.
+- **Game Desk**: about a hundred computers and consoles in 3D on their desk, true to the real ones, with their drive and monitor. Take a game from the boxes, put it in the machine, and it starts on the monitor.
+- **Retro TV**: your games' videos on a cathode-ray television in a room in 3D, with channels and zapping, 12 TVs (famous ones too), 6 rooms and LEDs behind the set. Press Play and the game runs right there, on the TV.
+- **Arcade Room**: your arcade games on a candy cabinet in an ’80s arcade in 3D. Take a token from the jar beside it: into the coin slot, and the game starts on the cabinet. For vertical games the monitor turns.
 - **Under the Covers**: your handheld games inside their own console, under the covers with a torch, in the car at night or under the umbrella, and you play them right there.
 - **Card Binder**: your favorites as 3D collector's cards, bronze, silver or gold by your RetroAchievements.
-- **Retro Music**: your games' soundtracks on cassette, in a 3D tape player, with the game's video on the TV behind it.
-- **Museum**: a hall for each decade, a glass case for each system, the spotlight as bright as the hours you played.
+- **Retro Music**: your games' soundtracks on cassette, in a 3D tape player, and your own **mixtapes** with a card written by hand.
+- **Museum**: halls by decade that you set up, each case a system in a year with its games on the wall; walk through it with the keyboard, the mouse or a joypad.
 - **Game Shelf**: a 3D bookcase of real boxes for each system and region. Open one, hold the cartridge or disc, read the manual.
 - **Pixel diorama**: every screenshot made of little 3D cubes, one per pixel, with real shadows.
 - **Newsstand**: your PDF magazines in piles on a 3D desk, to leaf through page by page, each page linked to the games it speaks of.
@@ -182,7 +193,7 @@ What each version brought: the [**release notes**](https://retroplay-gamemanager
 **Details and media**
 - Edit titles, descriptions, dates, genres and ratings, one game or many at once.
 - Covers, screenshots, videos and manuals: drag, paste, or pick them from the web.
-- Automatic scraping from **ScreenScraper**, with **IGDB** as an extra source.
+- Automatic scraping from **ScreenScraper**, with **IGDB** as an extra source, and a game’s metadata reset to start over.
 
 **Versions and formats**
 - One game in several regions or kinds of file (for example LHA and ADF), duplicates joined in a click.
@@ -191,6 +202,8 @@ What each version brought: the [**release notes**](https://retroplay-gamemanager
 **Frontends**
 - Connect <img src="images/frontends/es-de.png" width="20" height="20" align="top" alt=""> **ES-DE**, <img src="images/frontends/mister.png" width="20" height="20" align="top" alt=""> **MiSTer FPGA**, <img src="images/frontends/retroarch.png" width="20" height="20" align="top" alt=""> **RetroArch**, <img src="images/frontends/retropie.png" width="20" height="20" align="top" alt=""> **RetroPie** or <img src="images/frontends/batocera.png" width="20" height="20" align="top" alt=""> **Batocera**.
 - Install and uninstall games with one click, and bring into the archive the games only the frontend has.
+- **Update the MiSTer** with update_all from the app, and see what changed.
+- **Your GOG library** beside the archive: browse it, install and play.
 - **Play** straight from the app, wherever the game is installed.
 - **Emulators and commands**: choose the emulator and the command line Play starts a system’s games with, or give a single game its own.
 
@@ -206,7 +219,8 @@ What each version brought: the [**release notes**](https://retroplay-gamemanager
 - **Your phone as a remote**: browse and start games from the sofa, read your magazines, then a second screen with your notes, the manual and the cheats while you play.
 - **Discord status**: your friends see what you’re playing.
 - **Saves** kept safe in the archive, so you play on the <img src="images/frontends/mister.png" width="20" height="20" align="top" alt=""> **MiSTer** and go on with your PC.
-- **DIP switches** for arcade games: lives, coins and difficulty.
+- **DIP switches** and **control panels** for arcade games: lives, coins and difficulty; the lever, the buttons and what each one does.
+- **Map the buttons** for RetroArch on each system’s original pad, for one game or a whole system.
 
 **Tools**
 - **Add games** from a folder of ROMs: copied into the archive, or moved, so they don't take twice the space. Prototypes, betas, hacks and alternates can stay out.

@@ -6,8 +6,8 @@
    "img": "01.webp",
    "hold": 1000,
    "cursor": {
-    "x": 10.12,
-    "y": 96
+    "x": 10.13,
+    "y": 96.05
    },
    "action": "click"
   },
@@ -15,8 +15,8 @@
    "img": "02.webp",
    "hold": 1000,
    "cursor": {
-    "x": 10.12,
-    "y": 76.9
+    "x": 10.13,
+    "y": 77.3
    },
    "action": "click"
   },
@@ -31,69 +31,99 @@
   },
   {
    "img": "04.webp",
-   "hold": 3200
+   "hold": 2600
   },
   {
    "img": "05.webp",
-   "hold": 500
+   "hold": 1100,
+   "cursor": {
+    "x": 60.16,
+    "y": 66.92
+   },
+   "action": "click"
   },
   {
    "img": "06.webp",
-   "hold": 2800
-  },
-  {
-   "img": "07.webp",
    "hold": 2200
   },
   {
+   "img": "07.webp",
+   "hold": 1300,
+   "cursor": {
+    "x": 84.22,
+    "y": 80.51
+   },
+   "action": "click"
+  },
+  {
    "img": "08.webp",
-   "hold": 2400
+   "hold": 1800,
+   "cursor": {
+    "x": 84.22,
+    "y": 44.14
+   },
+   "action": "click"
   },
   {
    "img": "09.webp",
-   "hold": 900,
+   "hold": 800,
    "cursor": {
-    "x": 94.37,
-    "y": 10.45
+    "x": 83.84,
+    "y": 67.68
    },
    "action": "click"
   },
   {
    "img": "10.webp",
-   "hold": 2800
+   "hold": 800,
+   "cursor": {
+    "x": 83.84,
+    "y": 69.43
+   },
+   "action": "click"
   },
   {
    "img": "11.webp",
-   "hold": 900,
+   "hold": 1400,
    "cursor": {
-    "x": 94.42,
-    "y": 50.83
+    "x": 83.84,
+    "y": 75.43
    },
    "action": "click"
   },
   {
    "img": "12.webp",
-   "hold": 2600
+   "hold": 1100,
+   "cursor": {
+    "x": 83.84,
+    "y": 39.52
+   },
+   "action": "click"
   },
   {
    "img": "13.webp",
-   "hold": 900,
+   "hold": 1300,
    "cursor": {
-    "x": 94.66,
-    "y": 53.51
+    "x": 83.84,
+    "y": 77.26
    },
    "action": "click"
   },
   {
    "img": "14.webp",
-   "hold": 2800
+   "hold": 1800,
+   "cursor": {
+    "x": 84.22,
+    "y": 42.08
+   },
+   "action": "click"
   },
   {
    "img": "15.webp",
-   "hold": 500,
+   "hold": 800,
    "cursor": {
-    "x": 97.34,
-    "y": 57.25
+    "x": 84.22,
+    "y": 74.28
    },
    "action": "click"
   },
@@ -103,15 +133,42 @@
   },
   {
    "img": "17.webp",
-   "hold": 500
+   "hold": 3200
   },
   {
    "img": "18.webp",
-   "hold": 2800
+   "hold": 700,
+   "key": "S"
   },
   {
    "img": "19.webp",
-   "hold": 3200
+   "hold": 3000
+  },
+  {
+   "img": "20.webp",
+   "hold": 1200,
+   "cursor": {
+    "x": 50.04,
+    "y": 52.56
+   },
+   "to": {
+    "x": 43.79,
+    "y": 51.31
+   },
+   "action": "drag"
+  },
+  {
+   "img": "21.webp",
+   "hold": 2600
+  },
+  {
+   "img": "22.webp",
+   "hold": 700,
+   "key": "W"
+  },
+  {
+   "img": "23.webp",
+   "hold": 3000
   }
  ]
 }
