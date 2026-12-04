@@ -90,25 +90,25 @@
    "img": "13.webp",
    "hold": 1300,
    "cursor": {
-    "x": 80.56,
-    "y": 53.61
-   },
-   "action": "click"
-  },
-  {
-   "img": "14.webp",
-   "hold": 1300,
-   "cursor": {
     "x": 91.87,
     "y": 53.61
    },
    "action": "click"
   },
   {
-   "img": "15.webp",
-   "hold": 1300,
+   "img": "14.webp",
+   "hold": 1400,
    "cursor": {
-    "x": 69.25,
+    "x": 80.56,
+    "y": 70.47
+   },
+   "action": "click"
+  },
+  {
+   "img": "15.webp",
+   "hold": 1400,
+   "cursor": {
+    "x": 91.87,
     "y": 70.47
    },
    "action": "click"
@@ -117,8 +117,8 @@
    "img": "16.webp",
    "hold": 1500,
    "cursor": {
-    "x": 80.06,
-    "y": 89.13
+    "x": 91.87,
+    "y": 87.33
    },
    "action": "click"
   },
@@ -126,8 +126,8 @@
    "img": "17.webp",
    "hold": 1500,
    "cursor": {
-    "x": 91.38,
-    "y": 89.13
+    "x": 80.56,
+    "y": 89.09
    },
    "action": "click"
   },
@@ -135,8 +135,8 @@
    "img": "18.webp",
    "hold": 1500,
    "cursor": {
-    "x": 80.06,
-    "y": 89.09
+    "x": 80.56,
+    "y": 89.16
    },
    "action": "click"
   },

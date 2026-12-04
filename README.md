@@ -86,12 +86,47 @@ Get the latest version from the [**Releases**](https://github.com/gerrykeys/retr
 
 What each version brought: the [**release notes**](https://retroplay-gamemanager.com/guide/release-notes/).
 
+### Requirements
+
+| | |
+|---|---|
+| **System** | Windows 10 or 11, 64-bit |
+| **Memory** | 8 GB of RAM. With a 3D scene open the app holds about 2 GB, up to 3.4 GB on integrated graphics. |
+| **Disk** | About 420 MB installed, plus your archive. |
+| **Graphics** | DirectX 11. For the 3D scenes, a dedicated graphics card: on a small integrated chip the library and most scenes run, but Arcade Room crawls and Retro TV stutters. |
+
+Measured on one PC, with version 1.1.0: an NVIDIA RTX 5080 keeps every scene at 240 frames per second; the Ryzen 7 9800X3D's built-in Radeon (2 compute units) runs Arcade Room at 4 and Retro TV at 59 with pauses. Never tried on mid-range or older graphics cards, nor with less memory: the 8 GB is a suggestion, not a measurement.
+
 > [!NOTE]
 > The app is not code-signed yet, so Windows SmartScreen may warn you the first time: click **More info → Run anyway**.
 
 ## Features
 
 <table>
+  <tr>
+    <td width="50%"><img src="images/rooms-weather.webp" alt="Retro TV: a Philco Predicta in a mountain cabin at night, snow falling outside the window"></td>
+    <td width="50%"><img src="images/game-desk-room.webp" alt="Game Desk: the Super Nintendo in a city loft at night, rain on the window"></td>
+  </tr>
+  <tr>
+    <td align="center"><sub>Rooms and weather</sub></td>
+    <td align="center"><sub>The Game Desk by the window</sub></td>
+  </tr>
+  <tr>
+    <td width="50%"><img src="images/under-the-covers.webp" alt="Under the Covers: Advance Wars in a Game Boy Advance in 3D, on the pillow under the covers"></td>
+    <td width="50%"><img src="images/newsstand.webp" alt="Newsstand: a magazine open on a lacquered desk, a page pulled by its corner"></td>
+  </tr>
+  <tr>
+    <td align="center"><sub>Under the Covers in 3D</sub></td>
+    <td align="center"><sub>The Newsstand in 3D</sub></td>
+  </tr>
+  <tr>
+    <td width="50%"><img src="images/driving-cabinet.webp" alt="Arcade Room: the driving cabinet with its wheel, in a game center"></td>
+    <td width="50%"><img src="images/tv-sets.webp" alt="Retro TV: a Commodore 1702 monitor in a bedroom"></td>
+  </tr>
+  <tr>
+    <td align="center"><sub>More cabinets</sub></td>
+    <td align="center"><sub>More TVs</sub></td>
+  </tr>
   <tr>
     <td width="50%"><img src="images/game-desk.webp" alt="Game Desk: the Super Nintendo on its table with the TV, Street Fighter II Turbo read on the screen"></td>
     <td width="50%"><img src="images/game-desk-amiga.webp" alt="Game Desk: the Amiga on its desk, its disks in a box with their covers"></td>
@@ -125,28 +160,20 @@ What each version brought: the [**release notes**](https://retroplay-gamemanager
     <td align="center"><sub>Arcade control panels</sub></td>
   </tr>
   <tr>
-    <td width="50%"><img src="images/newsstand.webp" alt="Newsstand: a magazine open on the desk, a page pulled by its corner"></td>
+    <td width="50%"><img src="images/card-binder.webp" alt="Card Binder: Super Mario Bros. 3 as a gold collector's card, held up out of the binder"></td>
+    <td width="50%"><img src="images/game-shelf.webp" alt="Game Shelf: the Super Mario World box taken from the bookcase"></td>
+  </tr>
+  <tr>
+    <td align="center"><sub>Card Binder</sub></td>
+    <td align="center"><sub>Game Shelf</sub></td>
+  </tr>
+  <tr>
+    <td width="50%"><img src="images/pixel-diorama.webp" alt="Pixel diorama: Super Mario World's screenshot made of little 3D cubes"></td>
     <td width="50%"><img src="images/phone.webp" alt="The phone: a page of a magazine, with the game it speaks of below"></td>
   </tr>
   <tr>
-    <td align="center"><sub>Newsstand</sub></td>
-    <td align="center"><sub>Newsstand on the phone</sub></td>
-  </tr>
-  <tr>
-    <td width="50%"><img src="images/under-the-covers.webp" alt="Under the Covers: Tetris on a Game Boy under the covers, lit by a torch"></td>
-    <td width="50%"><img src="images/card-binder.webp" alt="Card Binder: Super Mario Bros. 3 as a gold collector's card, held up out of the binder"></td>
-  </tr>
-  <tr>
-    <td align="center"><sub>Under the Covers</sub></td>
-    <td align="center"><sub>Card Binder</sub></td>
-  </tr>
-  <tr>
-    <td width="50%"><img src="images/game-shelf.webp" alt="Game Shelf: the Super Mario World box taken from the bookcase"></td>
-    <td width="50%"><img src="images/pixel-diorama.webp" alt="Pixel diorama: Super Mario World's screenshot made of little 3D cubes"></td>
-  </tr>
-  <tr>
-    <td align="center"><sub>Game Shelf</sub></td>
     <td align="center"><sub>Pixel diorama</sub></td>
+    <td align="center"><sub>Newsstand on the phone</sub></td>
   </tr>
   <tr>
     <td width="50%"><img src="images/game-page.webp" alt="A game's page: artwork, Play button, details and media"></td>
@@ -179,16 +206,16 @@ What each version brought: the [**release notes**](https://retroplay-gamemanager
 - **More like this** on every game’s page: the same series, developer or genre.
 
 **Scenes**, a showcase at the foot of the sidebar
-- **Game Desk**: about a hundred computers and consoles in 3D on their desk, true to the real ones, with their drive and monitor. Take a game from the boxes, put it in the machine, and it starts on the monitor.
-- **Retro TV**: your games' videos on a cathode-ray television in a room in 3D, with channels and zapping, 12 TVs (famous ones too), 6 rooms and LEDs behind the set. Press Play and the game runs right there, on the TV.
-- **Arcade Room**: your arcade games on a candy cabinet in an ’80s arcade in 3D. Take a token from the jar beside it: into the coin slot, and the game starts on the cabinet. For vertical games the monitor turns.
-- **Under the Covers**: your handheld games inside their own console, under the covers with a torch, in the car at night or under the umbrella, and you play them right there.
+- **Game Desk**: about a hundred computers and consoles in 3D on their desk, true to the real ones, with their drive and monitor. Take a game from the boxes, put it in the machine, and it starts on the monitor. Put the desk in a room with windows, with the weather and the hour you like.
+- **Retro TV**: your games' videos on a cathode-ray television in a room in 3D, with channels and zapping, 17 TVs (famous ones too), 9 rooms and LEDs behind the set. Out of the windows, the hour and the weather: clear, rain, wind, storm or snow, with its sounds. Press Play and the game runs right there, on the TV.
+- **Arcade Room**: your arcade games on a cabinet in an ’80s arcade in 3D: candy ones in four colors, an upright, a cabaret, a widebody, a fibreglass one or a driving cabinet with its wheel. Take a token from the jar beside it: into the coin slot, and the game starts on the cabinet. For vertical games the monitor turns.
+- **Under the Covers**: your handheld games inside their own console in 3D, under the covers, in the car at night or under the umbrella. Take a game from its box and it goes into the console; turn the light off and the screen lights the blanket. You play them right there.
 - **Card Binder**: your favorites as 3D collector's cards, bronze, silver or gold by your RetroAchievements.
 - **Retro Music**: your games' soundtracks on cassette, in a 3D tape player, and your own **mixtapes** with a card written by hand.
 - **Museum**: halls by decade that you set up, each case a system in a year with its games on the wall; walk through it with the keyboard, the mouse or a joypad.
 - **Game Shelf**: a 3D bookcase of real boxes for each system and region. Open one, hold the cartridge or disc, read the manual.
 - **Pixel diorama**: every screenshot made of little 3D cubes, one per pixel, with real shadows.
-- **Newsstand**: your PDF magazines in piles on a 3D desk, to leaf through page by page, each page linked to the games it speaks of.
+- **Newsstand**: your PDF magazines in piles on a lacquered desk in 3D, under an architect’s lamp, to leaf through page by page, each page linked to the games it speaks of.
 
 **Details and media**
 - Edit titles, descriptions, dates, genres and ratings, one game or many at once.
@@ -223,7 +250,7 @@ What each version brought: the [**release notes**](https://retroplay-gamemanager
 - **Map the buttons** for RetroArch on each system’s original pad, for one game or a whole system.
 
 **Tools**
-- **Add games** from a folder of ROMs: copied into the archive, or moved, so they don't take twice the space. Prototypes, betas, hacks and alternates can stay out.
+- **Add games** from a folder of ROMs: copied into the archive, or moved, so they don't take twice the space (on the archive's own disk the move is instant). Prototypes, betas, hacks and alternates can stay out.
 - **Verify with DATs** (No-Intro, Redump, MAME…): check your dumps and see what is missing.
 - **Export** games to a .zip and **import** them into another archive.
 - An **archive report** in one picture, and your **RetroAchievements**.
