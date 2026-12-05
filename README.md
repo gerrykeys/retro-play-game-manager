@@ -92,10 +92,10 @@ What each version brought: the [**release notes**](https://retroplay-gamemanager
 |---|---|
 | **System** | Windows 10 or 11, 64-bit |
 | **Memory** | 8 GB of RAM. With a 3D scene open the app holds about 2 GB, up to 3.4 GB on integrated graphics. |
-| **Disk** | About 420 MB installed, plus your archive. |
+| **Disk** | About 405 MB installed, plus your archive. |
 | **Graphics** | DirectX 11. For the 3D scenes, a dedicated graphics card: on a small integrated chip the library and most scenes run, but Arcade Room crawls and Retro TV stutters. |
 
-Measured on one PC, with version 1.1.0: an NVIDIA RTX 5080 keeps every scene at 240 frames per second; the Ryzen 7 9800X3D's built-in Radeon (2 compute units) runs Arcade Room at 4 and Retro TV at 59 with pauses. Never tried on mid-range or older graphics cards, nor with less memory: the 8 GB is a suggestion, not a measurement.
+Measured on one PC, Retro TV again with version 1.2.0: an NVIDIA RTX 5080 keeps every scene at 240 frames per second; the Ryzen 7 9800X3D's built-in Radeon (2 compute units) runs Arcade Room at 4 and Retro TV at 46–76 with pauses. Never tried on mid-range or older graphics cards, nor with less memory: the 8 GB is a suggestion, not a measurement.
 
 > [!NOTE]
 > The app is not code-signed yet, so Windows SmartScreen may warn you the first time: click **More info → Run anyway**.
@@ -103,6 +103,14 @@ Measured on one PC, with version 1.1.0: an NVIDIA RTX 5080 keeps every scene at 
 ## Features
 
 <table>
+  <tr>
+    <td width="50%"><img src="images/lived-room.webp" alt="Retro TV: beside the set, the open box of Super Metroid with its cartridge and manual, and a magazine with a cassette on it"></td>
+    <td width="50%"><img src="images/lived-room-magazine.webp" alt="Retro TV: the magazine taken from beside the set, open at the review of Super Mario Bros. 3"></td>
+  </tr>
+  <tr>
+    <td align="center"><sub>The lived-in room</sub></td>
+    <td align="center"><sub>Pick up what you left about</sub></td>
+  </tr>
   <tr>
     <td width="50%"><img src="images/rooms-weather.webp" alt="Retro TV: a Philco Predicta in a mountain cabin at night, snow falling outside the window"></td>
     <td width="50%"><img src="images/game-desk-room.webp" alt="Game Desk: the Super Nintendo in a city loft at night, rain on the window"></td>
@@ -207,7 +215,7 @@ Measured on one PC, with version 1.1.0: an NVIDIA RTX 5080 keeps every scene at 
 
 **Scenes**, a showcase at the foot of the sidebar
 - **Game Desk**: about a hundred computers and consoles in 3D on their desk, true to the real ones, with their drive and monitor. Take a game from the boxes, put it in the machine, and it starts on the monitor. Put the desk in a room with windows, with the weather and the hour you like.
-- **Retro TV**: your games' videos on a cathode-ray television in a room in 3D, with channels and zapping, 17 TVs (famous ones too), 9 rooms and LEDs behind the set. Out of the windows, the hour and the weather: clear, rain, wind, storm or snow, with its sounds. Press Play and the game runs right there, on the TV.
+- **Retro TV**: your games' videos on a cathode-ray television in a room in 3D, with channels and zapping, 17 TVs (famous ones too), 9 rooms and LEDs behind the set. Out of the windows, the hour and the weather: clear, rain, wind, storm or snow, with its sounds. Beside the set lie the last game you played, the last magazine you read and the last cassette you heard: pick them up, turn the cartridge, leaf through the magazine. Press Play and the game runs right there, on the TV.
 - **Arcade Room**: your arcade games on a cabinet in an ’80s arcade in 3D: candy ones in four colors, an upright, a cabaret, a widebody, a fibreglass one or a driving cabinet with its wheel. Take a token from the jar beside it: into the coin slot, and the game starts on the cabinet. For vertical games the monitor turns.
 - **Under the Covers**: your handheld games inside their own console in 3D, under the covers, in the car at night or under the umbrella. Take a game from its box and it goes into the console; turn the light off and the screen lights the blanket. You play them right there.
 - **Card Binder**: your favorites as 3D collector's cards, bronze, silver or gold by your RetroAchievements.

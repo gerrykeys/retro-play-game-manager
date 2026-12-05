@@ -162,7 +162,7 @@
    "hold": 1500,
    "cursor": {
     "x": 94.07,
-    "y": 93.85
+    "y": 93.88
    },
    "action": "click"
   },
@@ -171,7 +171,7 @@
    "hold": 1800,
    "cursor": {
     "x": 91.87,
-    "y": 87.46
+    "y": 87.49
    },
    "action": "click"
   },
@@ -193,7 +193,7 @@
    "hold": 1200,
    "cursor": {
     "x": 69.25,
-    "y": 94.86
+    "y": 94.89
    },
    "action": "click"
   },
@@ -202,7 +202,7 @@
    "hold": 1800,
    "cursor": {
     "x": 73.81,
-    "y": 93.85
+    "y": 93.88
    },
    "action": "click"
   },
@@ -257,7 +257,7 @@
    "img": "35.webp",
    "hold": 1200,
    "cursor": {
-    "x": 74.97,
+    "x": 77.5,
     "y": 95.13
    },
    "action": "click"
@@ -270,7 +270,7 @@
    "img": "37.webp",
    "hold": 1200,
    "cursor": {
-    "x": 78.09,
+    "x": 80.63,
     "y": 95.13
    },
    "action": "click"
@@ -278,6 +278,119 @@
   {
    "img": "38.webp",
    "hold": 3600
+  },
+  {
+   "img": "39.webp",
+   "hold": 1400,
+   "cursor": {
+    "x": 50.04,
+    "y": 47.56
+   },
+   "to": {
+    "x": 61.76,
+    "y": 58.81
+   },
+   "action": "drag"
+  },
+  {
+   "img": "40.webp",
+   "hold": 3000
+  },
+  {
+   "img": "41.webp",
+   "hold": 1300,
+   "cursor": {
+    "x": 27.38,
+    "y": 61.06
+   },
+   "action": "click"
+  },
+  {
+   "img": "42.webp",
+   "hold": 2400
+  },
+  {
+   "img": "43.webp",
+   "hold": 1200,
+   "cursor": {
+    "x": 60.2,
+    "y": 55.06
+   },
+   "to": {
+    "x": 64.49,
+    "y": 58.19
+   },
+   "action": "drag"
+  },
+  {
+   "img": "44.webp",
+   "hold": 2400
+  },
+  {
+   "img": "45.webp",
+   "hold": 1000,
+   "cursor": {
+    "x": 75.15,
+    "y": 94.75
+   },
+   "action": "click"
+  },
+  {
+   "img": "46.webp",
+   "hold": 1300,
+   "cursor": {
+    "x": 28.79,
+    "y": 79.06
+   },
+   "action": "click"
+  },
+  {
+   "img": "47.webp",
+   "hold": 3000
+  },
+  {
+   "img": "48.webp",
+   "hold": 1200,
+   "cursor": {
+    "x": 75.2,
+    "y": 55.06
+   },
+   "action": "click"
+  },
+  {
+   "img": "49.webp",
+   "hold": 2800
+  },
+  {
+   "img": "50.webp",
+   "hold": 1000,
+   "cursor": {
+    "x": 75.78,
+    "y": 94.75
+   },
+   "action": "click"
+  },
+  {
+   "img": "51.webp",
+   "hold": 2400
+  },
+  {
+   "img": "52.webp",
+   "hold": 1200,
+   "cursor": {
+    "x": 64.36,
+    "y": 10.45
+   },
+   "action": "click"
+  },
+  {
+   "img": "53.webp",
+   "hold": 3200,
+   "cursor": {
+    "x": 80.77,
+    "y": 67.1
+   },
+   "action": "hover"
   }
  ]
 }
