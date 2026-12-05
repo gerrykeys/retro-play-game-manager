@@ -847,7 +847,7 @@
     <xhtml:link rel="alternate" hreflang="en" href="https://retroplay-gamemanager.com/guide/retro-tv/"/>
     <xhtml:link rel="alternate" hreflang="it" href="https://retroplay-gamemanager.com/it/guida/retro-tv/"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://retroplay-gamemanager.com/guide/retro-tv/"/>
-    <image:image><image:loc>https://retroplay-gamemanager.com/assets/anim/it/retro-tv/04.webp</image:loc></image:image>
+    <image:image><image:loc>https://retroplay-gamemanager.com/assets/anim/en/retro-tv/04.webp</image:loc></image:image>
   </url>
   <url>
     <loc>https://retroplay-gamemanager.com/it/guida/arcade-room/</loc>
@@ -855,7 +855,7 @@
     <xhtml:link rel="alternate" hreflang="en" href="https://retroplay-gamemanager.com/guide/arcade-room/"/>
     <xhtml:link rel="alternate" hreflang="it" href="https://retroplay-gamemanager.com/it/guida/arcade-room/"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://retroplay-gamemanager.com/guide/arcade-room/"/>
-    <image:image><image:loc>https://retroplay-gamemanager.com/assets/anim/it/arcade-room/04.webp</image:loc></image:image>
+    <image:image><image:loc>https://retroplay-gamemanager.com/assets/anim/en/arcade-room/04.webp</image:loc></image:image>
   </url>
   <url>
     <loc>https://retroplay-gamemanager.com/it/guida/sotto-le-coperte/</loc>
@@ -1323,11 +1323,11 @@
   </url>
   <url>
     <loc>https://retroplay-gamemanager.com/it/guida/aggiornamenti/</loc>
-    <lastmod>2026-11-22</lastmod>
+    <lastmod>2026-12-05</lastmod>
     <xhtml:link rel="alternate" hreflang="en" href="https://retroplay-gamemanager.com/guide/updates/"/>
     <xhtml:link rel="alternate" hreflang="it" href="https://retroplay-gamemanager.com/it/guida/aggiornamenti/"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://retroplay-gamemanager.com/guide/updates/"/>
-    <image:image><image:loc>https://retroplay-gamemanager.com/assets/anim/it/aggiornamenti/02.webp</image:loc></image:image>
+    <image:image><image:loc>https://retroplay-gamemanager.com/assets/anim/en/aggiornamenti/02.webp</image:loc></image:image>
   </url>
   <url>
     <loc>https://retroplay-gamemanager.com/it/guida/note-di-rilascio/</loc>

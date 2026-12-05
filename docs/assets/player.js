@@ -1,7 +1,8 @@
 // The animations of the guide: frames recorded from the app, a pointer that moves and clicks
 // over them, the keys pressed, and the steps of the page lit as they happen.
 // <div class="player" data-anim="aggiungere"></div> plays window.RP_ANIMS.aggiungere (from
-// assets/anim/<lang>.js), whose frames are in assets/anim/<lang>/<id>/.
+// assets/anim/<lang>.js), whose frames are in assets/anim/<lang>/<id>/ (or in the English folder,
+// when the animation says lang: 'en').
 // A plain script, not a module: the guide works opened as a file too.
 ;(function () {
   'use strict'
@@ -101,7 +102,7 @@
     ensure() {
       if (this.frames) return true
       if (!this.anim) return false
-      const base = `${BASE}assets/anim/${LANG}/${this.id}/`
+      const base = `${BASE}assets/anim/${this.anim.lang || LANG}/${this.id}/`
       this.frames = this.anim.steps.map((s, i) => {
         const img = new Image()
         img.className = 'frame'
