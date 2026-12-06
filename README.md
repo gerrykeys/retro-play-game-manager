@@ -93,9 +93,9 @@ What each version brought: the [**release notes**](https://retroplay-gamemanager
 | **System** | Windows 10 or 11, 64-bit |
 | **Memory** | 8 GB of RAM. With a 3D scene open the app holds about 2 GB, up to 3.4 GB on integrated graphics. |
 | **Disk** | About 405 MB installed, plus your archive. |
-| **Graphics** | DirectX 11. For the 3D scenes, a dedicated graphics card: on a small integrated chip the library and the scenes run, but Retro TV is slower (slower still with the new shaders) and Arcade Room stutters for a while after you open it. |
+| **Graphics** | DirectX 11. For the 3D scenes, a dedicated graphics card: on a small integrated chip the library and the scenes run, but Retro TV is slower (slower still with the Beam and Phosphor shaders), the Game Desk slows down once a game is in its console, and Arcade Room stutters for a while after you open it. |
 
-Measured on one PC, Retro TV and Arcade Room again with version 1.4.0: an NVIDIA RTX 5080 keeps every scene at 240 frames per second, with any shader; the Ryzen 7 9800X3D's built-in Radeon (2 compute units) runs Retro TV at about 75 (60 with Beam, 65 with Phosphor), and Arcade Room at the screen's rate once it settles, after a while of stutters down to 10. Never tried on mid-range or older graphics cards, nor with less memory: the 8 GB is a suggestion, not a measurement.
+Measured on one PC, the Game Desk again with version 1.5.0: an NVIDIA RTX 5080 keeps every scene at 240 frames per second, with any shader; the Ryzen 7 9800X3D's built-in Radeon (2 compute units) runs the Game Desk's boxes at about 175 and, with a game in its console, at about 35 (27 with Beam, 47 with Phosphor), Retro TV at about 75 (60 with Beam, 65 with Phosphor), and Arcade Room at the screen's rate once it settles, after a while of stutters down to 10. Never tried on mid-range or older graphics cards, nor with less memory: the 8 GB is a suggestion, not a measurement.
 
 > [!NOTE]
 > The app is not code-signed yet, so Windows SmartScreen may warn you the first time: click **More info → Run anyway**.
@@ -104,11 +104,27 @@ Measured on one PC, Retro TV and Arcade Room again with version 1.4.0: an NVIDIA
 
 <table>
   <tr>
+    <td width="50%"><img src="images/game-desk-groups.webp" alt="Game Desk: the pointer on the letter S at the foot of the SNES boxes, its games split into the groups St and Su, Street Fighter II Turbo in the first"></td>
+    <td width="50%"><img src="images/game-desk-shaders.webp" alt="Game Desk: Street Fighter II Turbo on the SNES monitor, the Picture panel open with the Phosphor shader chosen"></td>
+  </tr>
+  <tr>
+    <td align="center"><sub>Find a game at the Game Desk, as in a telephone book</sub></td>
+    <td align="center"><sub>…and see it with Retro TV's shaders</sub></td>
+  </tr>
+  <tr>
+    <td width="50%"><img src="images/lived-read.webp" alt="Retro TV: the magazine picked up beside the set, a page being turned by hand"></td>
+    <td width="50%"><img src="images/forgiving-search.webp" alt="The search: “castelvania” finds no games, and Did you mean offers Castlevania"></td>
+  </tr>
+  <tr>
+    <td align="center"><sub>Read in hand, as in the Newsstand</sub></td>
+    <td align="center"><sub>A search that forgives typos</sub></td>
+  </tr>
+  <tr>
     <td width="50%"><img src="images/crt-beam.webp" alt="Retro TV: the Picture panel with the Beam shader chosen, a Sony Trinitron close up"></td>
     <td width="50%"><img src="images/crt-phosphor.webp" alt="Arcade Room: Donkey Kong on the candy cabinet with the Phosphor shader, the Picture panel open"></td>
   </tr>
   <tr>
-    <td align="center"><sub>Two new CRT shaders: Beam</sub></td>
+    <td align="center"><sub>Three CRT shaders: Beam</sub></td>
     <td align="center"><sub>…and Phosphor, made for OLED screens</sub></td>
   </tr>
   <tr>
@@ -214,7 +230,7 @@ Measured on one PC, Retro TV and Arcade Room again with version 1.4.0: an NVIDIA
 - A **company map**: the developers and publishers of your games where they are in the world, and the people who make games on their own.
 - **The people behind the games**: composers and designers, each career an animated score or blueprint, with the soundtrack a click away.
 - **Gaming journeys**: games in a row, a note for each step, shared as a .zip with no game files.
-- A **search that understands** phrases like *Konami on NES* or *racing 80s*, a bar that always tells you what you are seeing, filters, saved filters, **favorites** and **collections**.
+- A **search that understands** phrases like *Konami on NES* or *racing 80s*, and forgives typos and words typed together (*megaman ii* finds Mega Man 2), a bar that always tells you what you are seeing, filters, saved filters, **favorites** and **collections**.
 - **Favorite systems** at the top of the sidebar, groups that fold, or the sidebar as a column of icons.
 - **Magazine scores**: what Famitsu, EGM, CVG and other magazines gave your games, as stickers, and the **masterpieces**.
 - Video and screenshots on hover, and games compared side by side.
@@ -222,8 +238,8 @@ Measured on one PC, Retro TV and Arcade Room again with version 1.4.0: an NVIDIA
 - **More like this** on every game’s page: the same series, developer or genre.
 
 **Scenes**, a showcase at the foot of the sidebar
-- **Game Desk**: about a hundred computers and consoles in 3D on their desk, true to the real ones, with their drive and monitor. Take a game from the boxes, put it in the machine, and it starts on the monitor. Put the desk in a room with windows, with the weather and the hour you like.
-- **Retro TV**: your games' videos on a cathode-ray television in a room in 3D, with channels and zapping, 17 TVs (famous ones too), 9 rooms and LEDs behind the set. Out of the windows, the hour and the weather: clear, rain, wind, storm or snow, with its sounds. Beside the set lie the last game you played, the last magazine you read and the last cassette you heard: pick them up, turn the cartridge, leaf through the magazine. Three CRT shaders: the classic tube, the electron beam line by line, or the phosphors at full strength for OLED screens. Press Play and the game runs right there, on the TV.
+- **Game Desk**: about a hundred computers and consoles in 3D on their desk, true to the real ones, with their drive and monitor. Find a game in its boxes by typing its name or letter by letter, as in a telephone book, put it in the machine, and it starts on the monitor, with Retro TV's three shaders. Put the desk in a room with windows, with the weather and the hour you like.
+- **Retro TV**: your games' videos on a cathode-ray television in a room in 3D, with channels and zapping, 17 TVs (famous ones too), 9 rooms and LEDs behind the set. Out of the windows, the hour and the weather: clear, rain, wind, storm or snow, with its sounds. Beside the set lie the last game you played, the last magazine you read and the last cassette you heard: pick them up, turn the cartridge, leaf through the magazine page by page by hand. Three CRT shaders: the classic tube, the electron beam line by line, or the phosphors at full strength for OLED screens. Press Play and the game runs right there, on the TV.
 - **Arcade Room**: your arcade games on a cabinet in an ’80s arcade in 3D: candy ones in four colors, an upright, a cabaret, a widebody, a fibreglass one or a driving cabinet with its wheel. Take a token from the jar beside it: into the coin slot, and the game starts on the cabinet. For vertical games the monitor turns. Both rooms move with a joypad too.
 - **Under the Covers**: your handheld games inside their own console in 3D, under the covers, in the car at night or under the umbrella. Take a game from its box and it goes into the console; turn the light off and the screen lights the blanket. You play them right there.
 - **Card Binder**: your favorites as 3D collector's cards, bronze, silver or gold by your RetroAchievements.
@@ -236,7 +252,7 @@ Measured on one PC, Retro TV and Arcade Room again with version 1.4.0: an NVIDIA
 **Details and media**
 - Edit titles, descriptions, dates, genres and ratings, one game or many at once.
 - Covers, screenshots, videos and manuals: drag, paste, or pick them from the web.
-- Automatic scraping from **ScreenScraper**, with **IGDB** as an extra source, and a game’s metadata reset to start over.
+- Automatic scraping from **ScreenScraper**, with **IGDB** as an extra source. A game it doesn’t find, you choose among the ones it could be; and a game’s metadata can be reset to start over.
 
 **Versions and formats**
 - One game in several regions or kinds of file (for example LHA and ADF), duplicates joined in a click.
@@ -266,7 +282,7 @@ Measured on one PC, Retro TV and Arcade Room again with version 1.4.0: an NVIDIA
 - **Map the buttons** for RetroArch on each system’s original pad, for one game or a whole system.
 
 **Tools**
-- **Add games** from a folder of ROMs: copied into the archive, or moved, so they don't take twice the space (on the archive's own disk the move is instant). Prototypes, betas, hacks and alternates can stay out.
+- **Add games** from a folder of ROMs: copied into the archive, or moved, so they don't take twice the space (on the archive's own disk the move is instant). Prototypes, betas, hacks and alternates can stay out; a ScummVM game comes with its whole folder.
 - **Verify with DATs** (No-Intro, Redump, MAME…): check your dumps and see what is missing.
 - **Export** games to a .zip and **import** them into another archive.
 - An **archive report** in one picture, and your **RetroAchievements**.

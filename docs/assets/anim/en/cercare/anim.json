@@ -67,6 +67,32 @@
   {
    "img": "09.webp",
    "hold": 3000
+  },
+  {
+   "img": "10.webp",
+   "hold": 900,
+   "cursor": {
+    "x": 48.7,
+    "y": 3.2
+   },
+   "action": "click"
+  },
+  {
+   "img": "11.webp",
+   "hold": 3200
+  },
+  {
+   "img": "12.webp",
+   "hold": 3200
+  },
+  {
+   "img": "13.webp",
+   "hold": 900,
+   "key": "Enter"
+  },
+  {
+   "img": "14.webp",
+   "hold": 3000
   }
  ]
 }
