@@ -93,9 +93,9 @@ What each version brought: the [**release notes**](https://retroplay-gamemanager
 | **System** | Windows 10 or 11, 64-bit |
 | **Memory** | 8 GB of RAM. With a 3D scene open the app holds about 2 GB, up to 3.4 GB on integrated graphics. |
 | **Disk** | About 405 MB installed, plus your archive. |
-| **Graphics** | DirectX 11. For the 3D scenes, a dedicated graphics card: on a small integrated chip the library and the scenes run, but Retro TV is slower (slower still with the Beam and Phosphor shaders), the Game Desk slows down once a game is in its console, and Arcade Room stutters for a while after you open it. |
+| **Graphics** | DirectX 11. For the 3D scenes, a dedicated graphics card: on a small integrated chip the library and the scenes run, but Retro TV is slower (slower still with the Beam and Phosphor shaders), the Game Desk slows down once a game is in its console, and Arcade Room stutters for a while after you open it or take a token, and while a token is close up. |
 
-Measured on one PC, the Game Desk again with version 1.5.0: an NVIDIA RTX 5080 keeps every scene at 240 frames per second, with any shader; the Ryzen 7 9800X3D's built-in Radeon (2 compute units) runs the Game Desk's boxes at about 175 and, with a game in its console, at about 35 (27 with Beam, 47 with Phosphor), Retro TV at about 75 (60 with Beam, 65 with Phosphor), and Arcade Room at the screen's rate once it settles, after a while of stutters down to 10. Never tried on mid-range or older graphics cards, nor with less memory: the 8 GB is a suggestion, not a measurement.
+Measured on one PC, Under the Covers and Arcade Room again with version 1.5.1: an NVIDIA RTX 5080 keeps every scene at 240 frames per second, with any shader; the Ryzen 7 9800X3D's built-in Radeon (2 compute units) runs Under the Covers at the screen's rate with the light on or off, the Game Desk's boxes at about 175 and, with a game in its console, at about 35 (27 with Beam, 47 with Phosphor), Retro TV at about 75 (60 with Beam, 65 with Phosphor), and Arcade Room at the screen's rate once it settles, after stutters down to about 5 when you take a token and for as long as a token is close up. Never tried on mid-range or older graphics cards, nor with less memory: the 8 GB is a suggestion, not a measurement.
 
 > [!NOTE]
 > The app is not code-signed yet, so Windows SmartScreen may warn you the first time: click **More info → Run anyway**.
@@ -103,6 +103,14 @@ Measured on one PC, the Game Desk again with version 1.5.0: an NVIDIA RTX 5080 k
 ## Features
 
 <table>
+  <tr>
+    <td width="50%"><img src="images/token-close.webp" alt="Arcade Room: a Street Fighter II token close up in the middle of the hall, turned by a drag, the jar and the cabinet behind it"></td>
+    <td width="50%"><img src="images/covers-dark.webp" alt="Under the Covers with the light off: Tetris on a Game Boy, its screen lighting the blanket around it"></td>
+  </tr>
+  <tr>
+    <td align="center"><sub>A token close up, to turn in your hand</sub></td>
+    <td align="center"><sub>Under the Covers in the dark</sub></td>
+  </tr>
   <tr>
     <td width="50%"><img src="images/game-desk-groups.webp" alt="Game Desk: the pointer on the letter S at the foot of the SNES boxes, its games split into the groups St and Su, Street Fighter II Turbo in the first"></td>
     <td width="50%"><img src="images/game-desk-shaders.webp" alt="Game Desk: Street Fighter II Turbo on the SNES monitor, the Picture panel open with the Phosphor shader chosen"></td>
