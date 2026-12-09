@@ -45,7 +45,7 @@ Retro Play Game Manager keeps your games in order: you add them, fix titles and 
     <td align="center" valign="top" width="20%">
       <a href="https://retroplay-gamemanager.com/guide/retroarch/"><img src="images/frontends/retroarch.png" width="64" height="64" alt="RetroArch"></a><br>
       <b>RetroArch</b><br>
-      <sub>On your PC, with its playlists</sub>
+      <sub>On your PC or an Android device, with its playlists</sub>
     </td>
     <td align="center" valign="top" width="20%">
       <a href="https://retroplay-gamemanager.com/guide/retropie/"><img src="images/frontends/retropie.png" width="64" height="64" alt="RetroPie"></a><br>
@@ -70,7 +70,7 @@ Retro Play Game Manager keeps your games in order: you add them, fix titles and 
 |---|---|
 | 🗄️ **The archive** | The folder with your games and everything that describes them: titles, covers, videos, saves. On your PC, a drive or a NAS. |
 | 🖥️ **The app** | Shows the archive like a game store. Here you search, fix and complete: every change goes into the archive. |
-| 🎮 **The frontend** | Where you play: <img src="images/frontends/es-de.png" width="20" height="20" align="top" alt=""> **ES-DE** or <img src="images/frontends/retroarch.png" width="20" height="20" align="top" alt=""> **RetroArch** on your PC, a <img src="images/frontends/mister.png" width="20" height="20" align="top" alt=""> **MiSTer FPGA**, a <img src="images/frontends/retropie.png" width="20" height="20" align="top" alt=""> **RetroPie** or a <img src="images/frontends/batocera.png" width="20" height="20" align="top" alt=""> **Batocera**. The app installs games there and starts them. |
+| 🎮 **The frontend** | Where you play: <img src="images/frontends/es-de.png" width="20" height="20" align="top" alt=""> **ES-DE** or <img src="images/frontends/retroarch.png" width="20" height="20" align="top" alt=""> **RetroArch** on your PC, **RetroArch** on an Android device, a <img src="images/frontends/mister.png" width="20" height="20" align="top" alt=""> **MiSTer FPGA**, a <img src="images/frontends/retropie.png" width="20" height="20" align="top" alt=""> **RetroPie** or a <img src="images/frontends/batocera.png" width="20" height="20" align="top" alt=""> **Batocera**. The app installs games there and starts them. |
 
 > [!TIP]
 > **Scrape your games with ScreenScraper.** Much of the app comes alive only when your games have their details and media: the timeline and *On this day* need the release dates, the company map the developers, Retro TV, Arcade Room and Under the Covers the videos, the Game Shelf and the Game Desk the covers. Right after adding games, get them from [ScreenScraper](https://www.screenscraper.fr/): a free account is enough. → [How to scrape](https://retroplay-gamemanager.com/guide/scraping/)
@@ -92,10 +92,10 @@ What each version brought: the [**release notes**](https://retroplay-gamemanager
 |---|---|
 | **System** | Windows 10 or 11, 64-bit |
 | **Memory** | 8 GB of RAM. With a 3D scene open the app holds about 2 GB, up to 3.4 GB on integrated graphics. |
-| **Disk** | About 405 MB installed, plus your archive. |
-| **Graphics** | DirectX 11. For the 3D scenes, a dedicated graphics card: on a small integrated chip the library and the scenes run, but Retro TV is slower (slower still with the Beam and Phosphor shaders), the Game Desk slows down once a game is in its console, and Arcade Room stutters for a while after you open it or take a token, and while a token is close up. |
+| **Disk** | About 407 MB installed, plus your archive. |
+| **Graphics** | DirectX 11. For the 3D scenes, a dedicated graphics card: on a small integrated chip the library and the scenes run, but Retro TV is slower (slower still with the Beam and Phosphor shaders), the Game Desk slows down once a game is in its console, Arcade Room stutters for a while after you open it or take a token, and while a token is close up, and the Trophy Room is slower while a cup fills, turns or makes way for another. |
 
-Measured on one PC, Under the Covers and Arcade Room again with version 1.5.1: an NVIDIA RTX 5080 keeps every scene at 240 frames per second, with any shader; the Ryzen 7 9800X3D's built-in Radeon (2 compute units) runs Under the Covers at the screen's rate with the light on or off, the Game Desk's boxes at about 175 and, with a game in its console, at about 35 (27 with Beam, 47 with Phosphor), Retro TV at about 75 (60 with Beam, 65 with Phosphor), and Arcade Room at the screen's rate once it settles, after stutters down to about 5 when you take a token and for as long as a token is close up. Never tried on mid-range or older graphics cards, nor with less memory: the 8 GB is a suggestion, not a measurement.
+Measured on one PC, the Trophy Room with version 1.6.0: an NVIDIA RTX 5080 keeps every scene at 240 frames per second, with any shader; the Ryzen 7 9800X3D's built-in Radeon (2 compute units) runs the Trophy Room at about 15–20 while a cup fills, turns or makes way for another, Under the Covers at the screen's rate with the light on or off, the Game Desk's boxes at about 175 and, with a game in its console, at about 35 (27 with Beam, 47 with Phosphor), Retro TV at about 75 (60 with Beam, 65 with Phosphor), and Arcade Room at the screen's rate once it settles, after stutters down to about 5 when you take a token and for as long as a token is close up. Never tried on mid-range or older graphics cards, nor with less memory: the 8 GB is a suggestion, not a measurement.
 
 > [!NOTE]
 > The app is not code-signed yet, so Windows SmartScreen may warn you the first time: click **More info → Run anyway**.
@@ -103,6 +103,22 @@ Measured on one PC, Under the Covers and Arcade Room again with version 1.5.1: a
 ## Features
 
 <table>
+  <tr>
+    <td width="50%"><img src="images/trophy-room.webp" alt="Trophy Room: Mega Man 2's crystal cup half full of gold, its box beside it"></td>
+    <td width="50%"><img src="images/covers-close.webp" alt="Under the Covers: the Advance Wars cartridge close up, taken from its box, to turn all the way round"></td>
+  </tr>
+  <tr>
+    <td align="center"><sub>Trophy Room: a crystal cup for every game you play</sub></td>
+    <td align="center"><sub>Under the Covers, up close</sub></td>
+  </tr>
+  <tr>
+    <td width="50%"><img src="images/retroarch-android.webp" alt="Connect a frontend: RetroArch on an Android device, its IP address and port for Wireless debugging"></td>
+    <td width="50%"><img src="images/free-space.webp" alt="Install 3 games in ES-DE: the bar of the disk after the install, what is used, what this install adds and what stays free"></td>
+  </tr>
+  <tr>
+    <td align="center"><sub>RetroArch on an Android device</sub></td>
+    <td align="center"><sub>The free space of the frontend, at a glance</sub></td>
+  </tr>
   <tr>
     <td width="50%"><img src="images/token-close.webp" alt="Arcade Room: a Street Fighter II token close up in the middle of the hall, turned by a drag, the jar and the cabinet behind it"></td>
     <td width="50%"><img src="images/covers-dark.webp" alt="Under the Covers with the light off: Tetris on a Game Boy, its screen lighting the blanket around it"></td>
@@ -249,12 +265,13 @@ Measured on one PC, Under the Covers and Arcade Room again with version 1.5.1: a
 - **Game Desk**: about a hundred computers and consoles in 3D on their desk, true to the real ones, with their drive and monitor. Find a game in its boxes by typing its name or letter by letter, as in a telephone book, put it in the machine, and it starts on the monitor, with Retro TV's three shaders. Put the desk in a room with windows, with the weather and the hour you like.
 - **Retro TV**: your games' videos on a cathode-ray television in a room in 3D, with channels and zapping, 17 TVs (famous ones too), 9 rooms and LEDs behind the set. Out of the windows, the hour and the weather: clear, rain, wind, storm or snow, with its sounds. Beside the set lie the last game you played, the last magazine you read and the last cassette you heard: pick them up, turn the cartridge, leaf through the magazine page by page by hand. Three CRT shaders: the classic tube, the electron beam line by line, or the phosphors at full strength for OLED screens. Press Play and the game runs right there, on the TV.
 - **Arcade Room**: your arcade games on a cabinet in an ’80s arcade in 3D: candy ones in four colors, an upright, a cabaret, a widebody, a fibreglass one or a driving cabinet with its wheel. Take a token from the jar beside it: into the coin slot, and the game starts on the cabinet. For vertical games the monitor turns. Both rooms move with a joypad too.
-- **Under the Covers**: your handheld games inside their own console in 3D, under the covers, in the car at night or under the umbrella. Take a game from its box and it goes into the console; turn the light off and the screen lights the blanket. You play them right there.
+- **Under the Covers**: your handheld games inside their own console in 3D, under the covers, in the car at night or under the umbrella. Take a game from its box to see it close up, and it goes into the console; look at the console from every side, right up to its screen; turn the light off and the screen lights the blanket. You play them right there.
 - **Card Binder**: your favorites as 3D collector's cards, bronze, silver or gold by your RetroAchievements.
 - **Retro Music**: your games' soundtracks on cassette, in a 3D tape player, and your own **mixtapes** with a card written by hand.
 - **Museum**: halls by decade that you set up, each case a system in a year with its games on the wall; walk through it with the keyboard, the mouse or a joypad.
-- **Game Shelf**: a 3D bookcase of real boxes for each system and region. Open one, hold the cartridge or disc, read the manual.
+- **Game Shelf**: a 3D bookcase of the real boxes of each system and region, at their true size, with the photos of their real spines. Open one, hold the cartridge or disc, read the manual.
 - **Pixel diorama**: every screenshot made of little 3D cubes, one per pixel, with real shadows.
+- **Trophy Room**: a crystal cup in 3D for every game in which you unlocked a RetroAchievements achievement, filling with gold with every one, the game’s box beside it.
 - **Newsstand**: your PDF magazines in piles on a lacquered desk in 3D, under an architect’s lamp, to leaf through page by page, each page linked to the games it speaks of.
 
 **Details and media**
@@ -268,7 +285,7 @@ Measured on one PC, Under the Covers and Arcade Room again with version 1.5.1: a
 
 **Frontends**
 - Connect <img src="images/frontends/es-de.png" width="20" height="20" align="top" alt=""> **ES-DE**, <img src="images/frontends/mister.png" width="20" height="20" align="top" alt=""> **MiSTer FPGA**, <img src="images/frontends/retroarch.png" width="20" height="20" align="top" alt=""> **RetroArch**, <img src="images/frontends/retropie.png" width="20" height="20" align="top" alt=""> **RetroPie** or <img src="images/frontends/batocera.png" width="20" height="20" align="top" alt=""> **Batocera**.
-- Install and uninstall games with one click, and bring into the archive the games only the frontend has.
+- Install and uninstall games with one click, seeing the free space left where the frontend keeps them, and bring into the archive the games only the frontend has.
 - **Update the MiSTer** with update_all from the app, and see what changed.
 - **Your GOG library** beside the archive: browse it, install and play.
 - **Play** straight from the app, wherever the game is installed.
@@ -293,7 +310,7 @@ Measured on one PC, Under the Covers and Arcade Room again with version 1.5.1: a
 - **Add games** from a folder of ROMs: copied into the archive, or moved, so they don't take twice the space (on the archive's own disk the move is instant). Prototypes, betas, hacks and alternates can stay out; a ScummVM game comes with its whole folder.
 - **Verify with DATs** (No-Intro, Redump, MAME…): check your dumps and see what is missing.
 - **Export** games to a .zip and **import** them into another archive.
-- An **archive report** in one picture, and your **RetroAchievements**.
+- An **archive report** in one picture, and your **RetroAchievements**, with their own Trophy Room.
 - **Check archive**: find and delete the media no game uses any more.
 - An **MCP server**: an AI assistant like Claude Code can search, fix and install games for you. The app lists every tool, each with a question to ask.
 
