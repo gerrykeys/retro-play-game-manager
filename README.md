@@ -73,7 +73,7 @@ Retro Play Game Manager keeps your games in order: you add them, fix titles and 
 | 🎮 **The frontend** | Where you play: <img src="images/frontends/es-de.png" width="20" height="20" align="top" alt=""> **ES-DE** or <img src="images/frontends/retroarch.png" width="20" height="20" align="top" alt=""> **RetroArch** on your PC, **RetroArch** on an Android device, a <img src="images/frontends/mister.png" width="20" height="20" align="top" alt=""> **MiSTer FPGA**, a <img src="images/frontends/retropie.png" width="20" height="20" align="top" alt=""> **RetroPie** or a <img src="images/frontends/batocera.png" width="20" height="20" align="top" alt=""> **Batocera**. The app installs games there and starts them. |
 
 > [!TIP]
-> **Scrape your games with ScreenScraper.** Much of the app comes alive only when your games have their details and media: the timeline and *On this day* need the release dates, the company map the developers, Retro TV, Arcade Room and Under the Covers the videos, the Game Shelf and the Game Desk the covers. Right after adding games, get them from [ScreenScraper](https://www.screenscraper.fr/): a free account is enough. → [How to scrape](https://retroplay-gamemanager.com/guide/scraping/)
+> **Scrape your games with ScreenScraper.** Much of the app comes alive only when your games have their details and media: the timeline and *On this day* need the release dates, the company map the developers, the game page, Retro TV, Arcade Room and Under the Covers the videos, the Game Shelf and the Game Desk the covers. Right after adding games, get them from [ScreenScraper](https://www.screenscraper.fr/): a free account is enough. → [How to scrape](https://retroplay-gamemanager.com/guide/scraping/)
 
 ## Download
 
@@ -93,9 +93,9 @@ What each version brought: the [**release notes**](https://retroplay-gamemanager
 | **System** | Windows 10 or 11, 64-bit |
 | **Memory** | 8 GB of RAM. With a 3D scene open the app holds about 2 GB, up to 3.4 GB on integrated graphics. |
 | **Disk** | About 407 MB installed, plus your archive. |
-| **Graphics** | DirectX 11. For the 3D scenes, a dedicated graphics card: on a small integrated chip the library and the scenes run, but Retro TV is slower (slower still with the Beam and Phosphor shaders), the Game Desk slows down once a game is in its console, Arcade Room stutters for a while after you open it or take a token, and while a token is close up, and the Trophy Room is slower while a cup fills, turns or makes way for another. |
+| **Graphics** | DirectX 11. For the 3D scenes, a dedicated graphics card: on a small integrated chip the library and most scenes run, but the Game Shelf may not draw at all (on the chip tried its bookcase stays white), Retro TV is slower (slower still with the Beam and Phosphor shaders), the Game Desk slows down once a game is in its console, Arcade Room stutters for a while after you open it or take a token, and while a token is close up, and the Trophy Room is slower while a cup fills, turns or makes way for another. |
 
-Measured on one PC, the Trophy Room with version 1.6.0: an NVIDIA RTX 5080 keeps every scene at 240 frames per second, with any shader; the Ryzen 7 9800X3D's built-in Radeon (2 compute units) runs the Trophy Room at about 15–20 while a cup fills, turns or makes way for another, Under the Covers at the screen's rate with the light on or off, the Game Desk's boxes at about 175 and, with a game in its console, at about 35 (27 with Beam, 47 with Phosphor), Retro TV at about 75 (60 with Beam, 65 with Phosphor), and Arcade Room at the screen's rate once it settles, after stutters down to about 5 when you take a token and for as long as a token is close up. Never tried on mid-range or older graphics cards, nor with less memory: the 8 GB is a suggestion, not a measurement.
+Measured on one PC, the game page and the Game Shelf with version 1.7.0: an NVIDIA RTX 5080 keeps every scene at 240 frames per second, with any shader; the Ryzen 7 9800X3D's built-in Radeon (2 compute units) runs the new game page at the screen's rate but doesn't draw the Game Shelf (1.6.0 neither), runs the Trophy Room at about 15–20 while a cup fills, turns or makes way for another, Under the Covers at the screen's rate with the light on or off, the Game Desk's boxes at about 175 and, with a game in its console, at about 35 (27 with Beam, 47 with Phosphor), Retro TV at about 75 (60 with Beam, 65 with Phosphor), and Arcade Room at the screen's rate once it settles, after stutters down to about 5 when you take a token and for as long as a token is close up. Never tried on mid-range or older graphics cards, nor with less memory: the 8 GB is a suggestion, not a measurement.
 
 > [!NOTE]
 > The app is not code-signed yet, so Windows SmartScreen may warn you the first time: click **More info → Run anyway**.
@@ -103,6 +103,30 @@ Measured on one PC, the Trophy Room with version 1.6.0: an NVIDIA RTX 5080 keeps
 ## Features
 
 <table>
+  <tr>
+    <td width="50%"><img src="images/collections.webp" alt="Collections: Arcade evenings, Platform legends and To finish this winter as banners, each with its two lines and its games’ covers"></td>
+    <td width="50%"><img src="images/collection-open.webp" alt="The collection Platform legends opened: its picture, its two lines and its games"></td>
+  </tr>
+  <tr>
+    <td align="center"><sub>Collections, in a showcase of their own</sub></td>
+    <td align="center"><sub>…each with two lines and a picture</sub></td>
+  </tr>
+  <tr>
+    <td width="50%"><img src="images/game-page.webp" alt="Super Metroid’s page: its artwork across the top, the logo, Play, the 3D cover and the numbers below"></td>
+    <td width="50%"><img src="images/game-page-box.webp" alt="Super Metroid’s page: the box, its back, the cartridge and the manual on a glass shelf"></td>
+  </tr>
+  <tr>
+    <td align="center"><sub>A new game page</sub></td>
+    <td align="center"><sub>…with the box and its artwork on a glass shelf</sub></td>
+  </tr>
+  <tr>
+    <td width="50%"><img src="images/export-import.webp" alt="Export / Import: a metadata .zip about to be imported into 36 games, Update or Fill in"></td>
+    <td width="50%"><img src="images/shelf-close.webp" alt="Game Shelf: the spines of the Super Nintendo boxes right up close, sharp"></td>
+  </tr>
+  <tr>
+    <td align="center"><sub>Export / Import metadata, collections and magazines</sub></td>
+    <td align="center"><sub>The Game Shelf up close</sub></td>
+  </tr>
   <tr>
     <td width="50%"><img src="images/trophy-room.webp" alt="Trophy Room: Mega Man 2's crystal cup half full of gold, its box beside it"></td>
     <td width="50%"><img src="images/covers-close.webp" alt="Under the Covers: the Advance Wars cartridge close up, taken from its box, to turn all the way round"></td>
@@ -232,11 +256,11 @@ Measured on one PC, the Trophy Room with version 1.6.0: an NVIDIA RTX 5080 keeps
     <td align="center"><sub>Newsstand on the phone</sub></td>
   </tr>
   <tr>
-    <td width="50%"><img src="images/game-page.webp" alt="A game's page: artwork, Play button, details and media"></td>
+    <td width="50%"><img src="images/shelf-turned.webp" alt="Game Shelf: the view turned with the right button, looking along the shelves of boxes"></td>
     <td width="50%"><img src="images/desktop-mode.webp" alt="Desktop Mode: the app full screen, like a console"></td>
   </tr>
   <tr>
-    <td align="center"><sub>The game page</sub></td>
+    <td align="center"><sub>Game Shelf: look along the shelves</sub></td>
     <td align="center"><sub>Desktop Mode</sub></td>
   </tr>
   <tr>
@@ -250,11 +274,12 @@ Measured on one PC, the Trophy Room with version 1.6.0: an NVIDIA RTX 5080 keeps
 </table>
 
 **Library**
-- A cover grid, a list or a **timeline** of your systems year by year, fast even with tens of thousands of games.
+- A cover grid, a list or a **timeline** of your systems year by year, fast even with tens of thousands of games. Changing view, the games in sight fly to their place in the next one.
+- **Collections** in a showcase of their own, as banners, a grid or a mosaic, each with two lines and a picture.
 - A **company map**: the developers and publishers of your games where they are in the world, and the people who make games on their own.
 - **The people behind the games**: composers and designers, each career an animated score or blueprint, with the soundtrack a click away.
 - **Gaming journeys**: games in a row, a note for each step, shared as a .zip with no game files.
-- A **search that understands** phrases like *Konami on NES* or *racing 80s*, and forgives typos and words typed together (*megaman ii* finds Mega Man 2), a bar that always tells you what you are seeing, filters, saved filters, **favorites** and **collections**.
+- A **search that understands** phrases like *Konami on NES* or *racing 80s*, and forgives typos and words typed together (*megaman ii* finds Mega Man 2), a bar that always tells you what you are seeing, filters, saved filters and **favorites**.
 - **Favorite systems** at the top of the sidebar, groups that fold, or the sidebar as a column of icons.
 - **Magazine scores**: what Famitsu, EGM, CVG and other magazines gave your games, as stickers, and the **masterpieces**.
 - Video and screenshots on hover, and games compared side by side.
@@ -269,7 +294,7 @@ Measured on one PC, the Trophy Room with version 1.6.0: an NVIDIA RTX 5080 keeps
 - **Card Binder**: your favorites as 3D collector's cards, bronze, silver or gold by your RetroAchievements.
 - **Retro Music**: your games' soundtracks on cassette, in a 3D tape player, and your own **mixtapes** with a card written by hand.
 - **Museum**: halls by decade that you set up, each case a system in a year with its games on the wall; walk through it with the keyboard, the mouse or a joypad.
-- **Game Shelf**: a 3D bookcase of the real boxes of each system and region, at their true size, with the photos of their real spines. Open one, hold the cartridge or disc, read the manual.
+- **Game Shelf**: a 3D bookcase of the real boxes of each system and region, at their true size, with the photos of their real spines. Come close with the wheel, turn the view to look along the shelves; open a box, hold the cartridge or disc, read the manual.
 - **Pixel diorama**: every screenshot made of little 3D cubes, one per pixel, with real shadows.
 - **Trophy Room**: a crystal cup in 3D for every game in which you unlocked a RetroAchievements achievement, filling with gold with every one, the game’s box beside it.
 - **Newsstand**: your PDF magazines in piles on a lacquered desk in 3D, under an architect’s lamp, to leaf through page by page, each page linked to the games it speaks of.
@@ -310,6 +335,7 @@ Measured on one PC, the Trophy Room with version 1.6.0: an NVIDIA RTX 5080 keeps
 - **Add games** from a folder of ROMs: copied into the archive, or moved, so they don't take twice the space (on the archive's own disk the move is instant). Prototypes, betas, hacks and alternates can stay out; a ScummVM game comes with its whole folder.
 - **Verify with DATs** (No-Intro, Redump, MAME…): check your dumps and see what is missing.
 - **Export** games to a .zip and **import** them into another archive.
+- **Export / Import** the metadata, the collections or the magazines alone, without the game files: in another archive the games are found again by path or by the CRC of their files.
 - An **archive report** in one picture, and your **RetroAchievements**, with their own Trophy Room.
 - **Check archive**: find and delete the media no game uses any more.
 - An **MCP server**: an AI assistant like Claude Code can search, fix and install games for you. The app lists every tool, each with a question to ask.
