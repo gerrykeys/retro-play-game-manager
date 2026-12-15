@@ -92,10 +92,10 @@ What each version brought: the [**release notes**](https://retroplay-gamemanager
 |---|---|
 | **System** | Windows 10 or 11, 64-bit |
 | **Memory** | 8 GB of RAM. With a 3D scene open the app holds about 2 GB, up to 3.4 GB on integrated graphics. |
-| **Disk** | About 407 MB installed, plus your archive. |
-| **Graphics** | DirectX 11. For the 3D scenes, a dedicated graphics card: on a small integrated chip the library and most scenes run, but the Game Shelf may not draw at all (on the chip tried its bookcase stays white), Retro TV is slower (slower still with the Beam and Phosphor shaders), the Game Desk slows down once a game is in its console, Arcade Room stutters for a while after you open it or take a token, and while a token is close up, and the Trophy Room is slower while a cup fills, turns or makes way for another. |
+| **Disk** | About 408 MB installed, plus your archive. |
+| **Graphics** | DirectX 11. For the 3D scenes, a dedicated graphics card: on a small integrated chip the library and most scenes run, but the Game Shelf may not draw at all (on the chip tried its bookcase stays white), Retro TV is slower (slower still with the Beam and Phosphor shaders), the Game Desk slows down once a game is in its console, Arcade Room stutters for a while after you open it or take a token, and while a token is close up, the Trophy Room is slower while a cup fills, turns or makes way for another, and the game page across the whole window scrolls more slowly (in **Settings → Appearance** you can have the page as before). |
 
-Measured on one PC, the game page and the Game Shelf with version 1.7.0: an NVIDIA RTX 5080 keeps every scene at 240 frames per second, with any shader; the Ryzen 7 9800X3D's built-in Radeon (2 compute units) runs the new game page at the screen's rate but doesn't draw the Game Shelf (1.6.0 neither), runs the Trophy Room at about 15–20 while a cup fills, turns or makes way for another, Under the Covers at the screen's rate with the light on or off, the Game Desk's boxes at about 175 and, with a game in its console, at about 35 (27 with Beam, 47 with Phosphor), Retro TV at about 75 (60 with Beam, 65 with Phosphor), and Arcade Room at the screen's rate once it settles, after stutters down to about 5 when you take a token and for as long as a token is close up. Never tried on mid-range or older graphics cards, nor with less memory: the 8 GB is a suggestion, not a measurement.
+Measured on one PC, the game page across the whole window with version 1.8.0: an NVIDIA RTX 5080 keeps every scene at 240 frames per second, with any shader, and the game page at 240 (about 225 while it scrolls); the Ryzen 7 9800X3D's built-in Radeon (2 compute units) runs the game page at about 233 with its video playing but scrolls it at about 60–75 (the page as before, about 150–185), doesn't draw the Game Shelf (1.6.0 and 1.7.0 neither), runs the Trophy Room at about 15–20 while a cup fills, turns or makes way for another, Under the Covers at the screen's rate with the light on or off, the Game Desk's boxes at about 175 and, with a game in its console, at about 35 (27 with Beam, 47 with Phosphor), Retro TV at about 75 (60 with Beam, 65 with Phosphor), and Arcade Room at the screen's rate once it settles, after stutters down to about 5 when you take a token and for as long as a token is close up. Never tried on mid-range or older graphics cards, nor with less memory: the 8 GB is a suggestion, not a measurement.
 
 > [!NOTE]
 > The app is not code-signed yet, so Windows SmartScreen may warn you the first time: click **More info → Run anyway**.
@@ -104,20 +104,36 @@ Measured on one PC, the game page and the Game Shelf with version 1.7.0: an NVID
 
 <table>
   <tr>
+    <td width="50%"><img src="images/game-page.webp" alt="Super Metroid’s page across the whole window: its artwork under the frosted title bar and sidebar, the logo, Play and the box"></td>
+    <td width="50%"><img src="images/game-page-box.webp" alt="Super Metroid’s page: the box, its back, the cartridge and the manual on a glass shelf"></td>
+  </tr>
+  <tr>
+    <td align="center"><sub>The game page, across the whole window</sub></td>
+    <td align="center"><sub>…with the box and its artwork on a glass shelf</sub></td>
+  </tr>
+  <tr>
+    <td width="50%"><img src="images/stick.webp" alt="Export games to a stick for Batocera: 3 games with their details and media, the room on the stick and how to use it on Batocera"></td>
+    <td width="50%"><img src="images/gog-offline.webp" alt="GOG: the offline installers kept in the archive, Beneath a Steel Sky, Flight of the Amazon Queen, Little Big Adventure and Teenagent"></td>
+  </tr>
+  <tr>
+    <td align="center"><sub>Your games on a stick for Batocera, RetroPie or MiSTer FPGA</sub></td>
+    <td align="center"><sub>GOG’s offline installers in the archive</sub></td>
+  </tr>
+  <tr>
+    <td width="50%"><img src="images/default-covers.webp" alt="The library: Ecco, Kid Icarus and Lemmings without a cover of their own, each with a default cover in the style of its system’s boxes"></td>
+    <td width="50%"><img src="images/phone-3d.webp" alt="The phone: an issue of 16-Bit Gazette in 3D, its cover bending under the finger as the page turns"></td>
+  </tr>
+  <tr>
+    <td align="center"><sub>Default covers for the games that have none</sub></td>
+    <td align="center"><sub>The magazines in 3D on the phone</sub></td>
+  </tr>
+  <tr>
     <td width="50%"><img src="images/collections.webp" alt="Collections: Arcade evenings, Platform legends and To finish this winter as banners, each with its two lines and its games’ covers"></td>
     <td width="50%"><img src="images/collection-open.webp" alt="The collection Platform legends opened: its picture, its two lines and its games"></td>
   </tr>
   <tr>
     <td align="center"><sub>Collections, in a showcase of their own</sub></td>
     <td align="center"><sub>…each with two lines and a picture</sub></td>
-  </tr>
-  <tr>
-    <td width="50%"><img src="images/game-page.webp" alt="Super Metroid’s page: its artwork across the top, the logo, Play, the 3D cover and the numbers below"></td>
-    <td width="50%"><img src="images/game-page-box.webp" alt="Super Metroid’s page: the box, its back, the cartridge and the manual on a glass shelf"></td>
-  </tr>
-  <tr>
-    <td align="center"><sub>A new game page</sub></td>
-    <td align="center"><sub>…with the box and its artwork on a glass shelf</sub></td>
   </tr>
   <tr>
     <td width="50%"><img src="images/export-import.webp" alt="Export / Import: a metadata .zip about to be imported into 36 games, Update or Fill in"></td>
@@ -249,7 +265,7 @@ Measured on one PC, the game page and the Game Shelf with version 1.7.0: an NVID
   </tr>
   <tr>
     <td width="50%"><img src="images/pixel-diorama.webp" alt="Pixel diorama: Super Mario World's screenshot made of little 3D cubes"></td>
-    <td width="50%"><img src="images/phone.webp" alt="The phone: a page of a magazine, with the game it speaks of below"></td>
+    <td width="50%"><img src="images/phone.webp" alt="The phone: a page of 16-Bit Gazette in 3D, with Super Mario World, the game it speaks of, below"></td>
   </tr>
   <tr>
     <td align="center"><sub>Pixel diorama</sub></td>
@@ -276,6 +292,8 @@ Measured on one PC, the game page and the Game Shelf with version 1.7.0: an NVID
 **Library**
 - A cover grid, a list or a **timeline** of your systems year by year, fast even with tens of thousands of games. Changing view, the games in sight fly to their place in the next one.
 - **Collections** in a showcase of their own, as banners, a grid or a mosaic, each with two lines and a picture.
+- A **page for every game** that fills the window with its artwork and its video, a 3D cover and its box on a glass shelf.
+- **Default covers** for the games that have none, in the style of their system's boxes.
 - A **company map**: the developers and publishers of your games where they are in the world, and the people who make games on their own.
 - **The people behind the games**: composers and designers, each career an animated score or blueprint, with the soundtrack a click away.
 - **Gaming journeys**: games in a row, a note for each step, shared as a .zip with no game files.
@@ -312,7 +330,7 @@ Measured on one PC, the game page and the Game Shelf with version 1.7.0: an NVID
 - Connect <img src="images/frontends/es-de.png" width="20" height="20" align="top" alt=""> **ES-DE**, <img src="images/frontends/mister.png" width="20" height="20" align="top" alt=""> **MiSTer FPGA**, <img src="images/frontends/retroarch.png" width="20" height="20" align="top" alt=""> **RetroArch**, <img src="images/frontends/retropie.png" width="20" height="20" align="top" alt=""> **RetroPie** or <img src="images/frontends/batocera.png" width="20" height="20" align="top" alt=""> **Batocera**.
 - Install and uninstall games with one click, seeing the free space left where the frontend keeps them, and bring into the archive the games only the frontend has.
 - **Update the MiSTer** with update_all from the app, and see what changed.
-- **Your GOG library** beside the archive: browse it, install and play.
+- **Your GOG library** beside the archive: browse it, install and play, and keep GOG's offline installers in the archive.
 - **Play** straight from the app, wherever the game is installed.
 - **Emulators and commands**: choose the emulator and the command line Play starts a system’s games with, or give a single game its own.
 
@@ -325,16 +343,16 @@ Measured on one PC, the game page and the Game Shelf with version 1.7.0: an NVID
 - **Desktop Mode themes**: change its colors, fonts, music and even how each screen is laid out, or [make your own](https://retroplay-gamemanager.com/themes/).
 - **Play time** for every game, and **your retro year** told as a story, down to a card to share.
 - **Cheats** for RetroArch, from the libretro database, on as the game starts.
-- **Your phone as a remote**: browse and start games from the sofa, read your magazines, then a second screen with your notes, the manual and the cheats while you play.
+- **Your phone as a remote**: browse and start games from the sofa, read your magazines in 3D, then a second screen with your notes, the manual and the cheats while you play.
 - **Discord status**: your friends see what you’re playing.
 - **Saves** kept safe in the archive, so you play on the <img src="images/frontends/mister.png" width="20" height="20" align="top" alt=""> **MiSTer** and go on with your PC.
 - **DIP switches** and **control panels** for arcade games: lives, coins and difficulty; the lever, the buttons and what each one does.
-- **Map the buttons** for RetroArch on each system’s original pad, for one game or a whole system.
+- **Map the buttons** for RetroArch on the original pad of every system, for one game or a whole system.
 
 **Tools**
 - **Add games** from a folder of ROMs: copied into the archive, or moved, so they don't take twice the space (on the archive's own disk the move is instant). Prototypes, betas, hacks and alternates can stay out; a ScummVM game comes with its whole folder.
 - **Verify with DATs** (No-Intro, Redump, MAME…): check your dumps and see what is missing.
-- **Export** games to a .zip and **import** them into another archive.
+- **Export** games to a .zip and **import** them into another archive, or make them ready on a **USB stick** for Batocera, RetroPie or MiSTer FPGA, without connecting it.
 - **Export / Import** the metadata, the collections or the magazines alone, without the game files: in another archive the games are found again by path or by the CRC of their files.
 - An **archive report** in one picture, and your **RetroAchievements**, with their own Trophy Room.
 - **Check archive**: find and delete the media no game uses any more.
