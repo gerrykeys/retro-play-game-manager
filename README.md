@@ -92,7 +92,7 @@ What each version brought: the [**release notes**](https://retroplay-gamemanager
 |---|---|
 | **System** | Windows 10 or 11, 64-bit |
 | **Memory** | 8 GB of RAM. With a 3D scene open the app holds about 2 GB, up to 3.4 GB on integrated graphics. |
-| **Disk** | About 408 MB installed, plus your archive. |
+| **Disk** | About 407 MB installed, plus your archive. |
 | **Graphics** | DirectX 11. For the 3D scenes, a dedicated graphics card: on a small integrated chip the library and most scenes run, but the Game Shelf may not draw at all (on the chip tried its bookcase stays white), Retro TV is slower (slower still with the Beam and Phosphor shaders), the Game Desk slows down once a game is in its console, Arcade Room stutters for a while after you open it or take a token, and while a token is close up, the Trophy Room is slower while a cup fills, turns or makes way for another, and the game page across the whole window scrolls more slowly (in **Settings → Appearance** you can have the page as before). |
 
 Measured on one PC, the game page across the whole window with version 1.8.0: an NVIDIA RTX 5080 keeps every scene at 240 frames per second, with any shader, and the game page at 240 (about 225 while it scrolls); the Ryzen 7 9800X3D's built-in Radeon (2 compute units) runs the game page at about 233 with its video playing but scrolls it at about 60–75 (the page as before, about 150–185), doesn't draw the Game Shelf (1.6.0 and 1.7.0 neither), runs the Trophy Room at about 15–20 while a cup fills, turns or makes way for another, Under the Covers at the screen's rate with the light on or off, the Game Desk's boxes at about 175 and, with a game in its console, at about 35 (27 with Beam, 47 with Phosphor), Retro TV at about 75 (60 with Beam, 65 with Phosphor), and Arcade Room at the screen's rate once it settles, after stutters down to about 5 when you take a token and for as long as a token is close up. Never tried on mid-range or older graphics cards, nor with less memory: the 8 GB is a suggestion, not a measurement.
@@ -290,7 +290,7 @@ Measured on one PC, the game page across the whole window with version 1.8.0: an
 </table>
 
 **Library**
-- A cover grid, a list or a **timeline** of your systems year by year, fast even with tens of thousands of games. Changing view, the games in sight fly to their place in the next one.
+- A cover grid, a list or a **timeline** of your systems year by year, fast even with tens of thousands of games. Changing view, or the size of the covers, the games in sight glide to their new place.
 - **Collections** in a showcase of their own, as banners, a grid or a mosaic, each with two lines and a picture.
 - A **page for every game** that fills the window with its artwork and its video, a 3D cover and its box on a glass shelf.
 - **Default covers** for the games that have none, in the style of their system's boxes.
@@ -330,6 +330,7 @@ Measured on one PC, the game page across the whole window with version 1.8.0: an
 - Connect <img src="images/frontends/es-de.png" width="20" height="20" align="top" alt=""> **ES-DE**, <img src="images/frontends/mister.png" width="20" height="20" align="top" alt=""> **MiSTer FPGA**, <img src="images/frontends/retroarch.png" width="20" height="20" align="top" alt=""> **RetroArch**, <img src="images/frontends/retropie.png" width="20" height="20" align="top" alt=""> **RetroPie** or <img src="images/frontends/batocera.png" width="20" height="20" align="top" alt=""> **Batocera**.
 - Install and uninstall games with one click, seeing the free space left where the frontend keeps them, and bring into the archive the games only the frontend has.
 - **Update the MiSTer** with update_all from the app, and see what changed.
+- **Browse the files** of a MiSTer, a RetroPie or a Batocera on your network: send, receive, rename and delete them.
 - **Your GOG library** beside the archive: browse it, install and play, and keep GOG's offline installers in the archive.
 - **Play** straight from the app, wherever the game is installed.
 - **Emulators and commands**: choose the emulator and the command line Play starts a system’s games with, or give a single game its own.
